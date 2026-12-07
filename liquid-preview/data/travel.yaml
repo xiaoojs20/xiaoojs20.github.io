@@ -6611,6 +6611,12 @@ visits:
     regionZh: "四川"
     latitude: 30.65987
     longitude: 104.06332
+    # 2020 年 7 月的成都之行与 2026 年 12 月的都江堰之行是两次独立行程，时间轴必须分开。
+    trips:
+      - start: "2020-07"
+        end: "2020-07"
+      - start: "2026-12"
+        end: "2026-12"
     photos:
       - src: /img/travel/chengdu/20200717-成都-树上的大熊猫_IMG_20200717_102249.jpg
         date: "2020-07-17"
