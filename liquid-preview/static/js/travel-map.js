@@ -12,6 +12,15 @@
   const regionOf = v => (zh && v.regionZh) || v.region || '';
   const descOf = v => (zh && v.descriptionZh) || v.description || '';
   const photosOf = v => Array.isArray(v.photos) ? v.photos.filter(p=>p && p.src) : [];
+  // The grid paints ~220px cards, so it loads 640px thumbnails instead of the
+  // 2400px originals; the lightbox still opens the full-size photo.
+  const thumbOf = source => source.startsWith('/img/travel/') ? '/img/travel-thumbs/' + source.slice('/img/travel/'.length) : source;
+  const gridURL = source => {
+    const preview = window.PhotoPrivacy?.previewURL(source) || source;
+    const thumb = thumbOf(source);
+    // Protected portraits carry a cache-busting query on their preview; keep it.
+    return preview === source ? thumb : thumb + new URL(preview, location.href).search;
+  };
   const photoMonthOf = photo => typeof photo.date === 'string' && /^\d{4}-(0[1-9]|1[0-2])(?:-\d{2})?$/.test(photo.date) ? photo.date.slice(0,7) : '';
   const photoMonthsOf = v => [...new Set(photosOf(v).map(photoMonthOf).filter(Boolean))].sort();
   const formatMonth = month => {
@@ -140,7 +149,11 @@
         grid.replaceChildren();
         shown.forEach(photo=>{
         const btn=make('button','travel-photo');btn.type='button';
-        const img=make('img');img.src=window.PhotoPrivacy?.previewURL(photo.src)||photo.src;img.loading='lazy';img.alt=(zh && photo.captionZh)||photo.caption||text('旅行照片','Travel photo');
+        const img=make('img');img.loading='lazy';img.alt=(zh && photo.captionZh)||photo.caption||text('旅行照片','Travel photo');
+        // Fall back to the full-size photo if a thumbnail is missing.
+        const fullSize=window.PhotoPrivacy?.previewURL(photo.src)||photo.src;
+        img.addEventListener('error',()=>{if(img.src!==fullSize)img.src=fullSize;},{once:true});
+        img.src=gridURL(photo.src);
         btn.append(img);
         if (window.PhotoPrivacy?.isProtected(photo.src)) {
           const badge=make('span','photo-privacy-badge',text('🔒 回答问题查看','🔒 Answer to view'));

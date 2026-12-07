@@ -808,6 +808,10 @@ asset_collections:
     label: "travel"
     media_folder: /static/img/travel
     public_folder: /img/travel
+  - name: img_travel_thumbs
+    label: "travel-thumbs"
+    media_folder: /static/img/travel-thumbs
+    public_folder: /img/travel-thumbs
   - name: img_waline_icons
     label: "waline-icons"
     media_folder: /static/img/waline-icons
