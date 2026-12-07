@@ -155,13 +155,12 @@
         // treating that as "missing" would trade a 51 KB thumbnail for a 600 KB
         // original, so retry the thumbnail once before giving up on it.
         const fullSize=window.PhotoPrivacy?.previewURL(photo.src)||photo.src;
-        const fullSizeURL=new URL(fullSize,location.href).href;
         const thumb=gridURL(photo.src);
-        let thumbAttempts=0;
+        let thumbAttempts=0,usingFullSize=false;
         img.addEventListener('error',()=>{
-          if(img.src===fullSizeURL)return;
+          if(usingFullSize)return;
           if(thumbAttempts<1){thumbAttempts+=1;setTimeout(()=>{img.src=thumb;},150);return;}
-          img.src=fullSize;
+          usingFullSize=true;img.src=fullSize;
         });
         img.src=thumb;
         btn.append(img);
