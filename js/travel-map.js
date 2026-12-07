@@ -150,10 +150,20 @@
         shown.forEach(photo=>{
         const btn=make('button','travel-photo');btn.type='button';
         const img=make('img');img.loading='lazy';img.alt=(zh && photo.captionZh)||photo.caption||text('旅行照片','Travel photo');
-        // Fall back to the full-size photo if a thumbnail is missing.
+        // Fall back to the full-size photo only when the thumbnail is really
+        // unavailable. Fast scrolling aborts in-flight thumbnail requests, and
+        // treating that as "missing" would trade a 51 KB thumbnail for a 600 KB
+        // original, so retry the thumbnail once before giving up on it.
         const fullSize=window.PhotoPrivacy?.previewURL(photo.src)||photo.src;
-        img.addEventListener('error',()=>{if(img.src!==fullSize)img.src=fullSize;},{once:true});
-        img.src=gridURL(photo.src);
+        const fullSizeURL=new URL(fullSize,location.href).href;
+        const thumb=gridURL(photo.src);
+        let thumbAttempts=0;
+        img.addEventListener('error',()=>{
+          if(img.src===fullSizeURL)return;
+          if(thumbAttempts<1){thumbAttempts+=1;setTimeout(()=>{img.src=thumb;},150);return;}
+          img.src=fullSize;
+        });
+        img.src=thumb;
         btn.append(img);
         if (window.PhotoPrivacy?.isProtected(photo.src)) {
           const badge=make('span','photo-privacy-badge',text('🔒 回答问题查看','🔒 Answer to view'));
