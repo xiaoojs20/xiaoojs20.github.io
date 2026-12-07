@@ -6649,13 +6649,63 @@ visits:
     regionZh: "四川 · 阿坝"
     latitude: 31.588027
     longitude: 103.021044
-    # 预设相册：后续照片的 album / albumZh 需与此处保持一致。
-    albums:
-      - name: "Taoping Qiang Village"
-        nameZh: "桃坪羌寨"
-      - name: "Bipenggou Valley"
-        nameZh: "毕棚沟"
-    photos: []
+    photos:
+      - src: /img/travel/li-county/20261205-理县-湖面倒映雪山.jpg
+        date: "2026-12-05"
+        caption: "Snow-dusted peaks mirrored in a still alpine lake"
+        captionZh: "雪峰倒映在平静的高山湖面"
+      - src: /img/travel/li-county/20261205-理县-湖面倒映雪山_DSC01963.jpg
+        date: "2026-12-05"
+        caption: "A vertical view of the peaks and their reflection, framed by bare twigs"
+        captionZh: "竖看雪峰与湖中倒影，枯枝作框"
+      - src: /img/travel/li-county/20261205-理县-雪峰与冷杉林.jpg
+        date: "2026-12-05"
+        caption: "A snow-capped ridge above dark fir forest in the blue hour"
+        captionZh: "蓝调时刻，雪峰之下是幽暗的冷杉林"
+      - src: /img/travel/li-county/20261205-理县-山谷湖面倒影.jpg
+        date: "2026-12-05"
+        caption: "A wide view of the valley, snowy peaks doubled in the lake"
+        captionZh: "山谷全景，雪峰在湖中成双"
+      - src: /img/travel/li-county/20261205-理县-冰瀑与雪山.jpg
+        date: "2026-12-05"
+        caption: "A frozen cascade beneath a sunlit snowy summit"
+        captionZh: "冰瀑之下，是被阳光照亮的雪山"
+      - src: /img/travel/li-county/20261205-理县-湖面倒映雪山_DSC02016.jpg
+        date: "2026-12-05"
+        caption: "The sunlit summit and its rippling reflection"
+        captionZh: "被阳光点亮的峰顶，与微微荡漾的倒影"
+      - src: /img/travel/li-county/20261205-理县-雪山与观光车.jpg
+        date: "2026-12-05"
+        caption: "Snowy peaks behind tall firs, shuttle buses parked at the valley floor"
+        captionZh: "高耸冷杉后的雪山，山脚停着观光车"
+      - src: /img/travel/li-county/20261205-理县-冰瀑.jpg
+        date: "2026-12-05"
+        caption: "Ice built up where the stream freezes mid-fall"
+        captionZh: "溪流在半途冻结，堆叠成一道冰瀑"
+      - src: /img/travel/li-county/20261205-理县-磐羊湖石刻.jpg
+        date: "2026-12-05"
+        caption: "The carved stone marking Panyang Lake, a ram statue standing above it"
+        captionZh: "磐羊湖石刻，上方立着盘羊雕像"
+      - src: /img/travel/li-county/20261205-理县-雪地与雪山.jpg
+        date: "2026-12-05"
+        caption: "A snowfield busy with visitors beneath the surrounding peaks"
+        captionZh: "雪地上游客往来，远处群峰环抱"
+      - src: /img/travel/li-county/20261205-理县-猎人屋.jpg
+        date: "2026-12-05"
+        caption: "A log hut hung with a ram skull, half buried in snow"
+        captionZh: "挂着羊头骨的猎人屋，半埋在雪里"
+      - src: /img/travel/li-county/20261205-理县-雪谷溪流.jpg
+        date: "2026-12-05"
+        caption: "A half-frozen stream winding through the snowy valley"
+        captionZh: "半结冰的溪流，蜿蜒穿过雪谷"
+      - src: /img/travel/li-county/20261205-理县-杉林与雪峰.jpg
+        date: "2026-12-05"
+        caption: "Bare firs and a wooden pavilion under a deep blue sky"
+        captionZh: "落光叶子的杉树与木亭，天空湛蓝"
+      - src: /img/travel/li-county/20261205-理县-灰白岩峰.jpg
+        date: "2026-12-05"
+        caption: "A pale grey rock peak rising above layered cliffs"
+        captionZh: "灰白岩峰，耸立在层叠的崖壁之上"
 
   - id: jiuzhaigou
     group: sichuan
