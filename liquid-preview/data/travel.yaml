@@ -6640,6 +6640,60 @@ visits:
         date: "2020-07-17"
         caption: "A stone statue of Du Fu among the bamboo at Du Fu Thatched Cottage"
         captionZh: "杜甫草堂，竹影间的杜甫石像"
+      - src: /img/travel/chengdu/20261204-成都-二王庙红墙殿宇.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "Erwang Temple built into the hillside, its red halls among old trees"
+        captionZh: "二王庙依山而建，红墙殿宇掩映在古树间"
+      - src: /img/travel/chengdu/20261204-成都-二王庙廊下匾额.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "Layers of inscribed plaques hanging under the corridor of Erwang Temple"
+        captionZh: "二王庙廊下，匾额层层高悬"
+      - src: /img/travel/chengdu/20261204-成都-道福万代照壁.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "A screen wall inscribed 道福万代, blessings for generations, at Erwang Temple"
+        captionZh: "二王庙内“道福万代”照壁"
+      - src: /img/travel/chengdu/20261204-成都-深淘滩低作堰照壁.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "The wall inscribed 深淘滩 低作堰, the old rule for dredging the channel and keeping the weir low"
+        captionZh: "“深淘滩、低作堰”照壁，治水的古训"
+      - src: /img/travel/chengdu/20261204-成都-岷江与山腰殿宇.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "The jade-green Min River, red walls on the bank and temple halls on the hillside"
+        captionZh: "岷江碧水，岸边红墙与山腰殿宇相映"
+      - src: /img/travel/chengdu/20261204-成都-安澜索桥.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "Anlan Suspension Bridge across the Min River, hung with rows of red lanterns"
+        captionZh: "安澜索桥横跨岷江，桥上红灯笼成排"
+      - src: /img/travel/chengdu/20261204-成都-鱼嘴分水堤.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "The Yuzui Fish Mouth levee dividing the river, visitors on its viewing deck"
+        captionZh: "鱼嘴分水堤，游客站在观景台上"
+      - src: /img/travel/chengdu/20261204-成都-岷江对岸古建秋色.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "Temple halls on the far bank of the Min River, framed by late-autumn foliage"
+        captionZh: "岷江对岸的殿宇与深秋彩林"
+      - src: /img/travel/chengdu/20261204-成都-岷江江湾崖壁.jpg
+        date: "2026-12-04"
+        album: "Dujiangyan"
+        albumZh: "都江堰"
+        caption: "The Min River sweeping around a wooded cliff, white water on the green current"
+        captionZh: "岷江绕过崖壁，碧水泛起白浪"
   - id: li-county
     group: sichuan
     geoGroup: china
@@ -6706,6 +6760,22 @@ visits:
         date: "2026-12-05"
         caption: "A pale grey rock peak rising above layered cliffs"
         captionZh: "灰白岩峰，耸立在层叠的崖壁之上"
+      - src: /img/travel/li-county/20261205-理县-瀑布与雪峰.jpg
+        date: "2026-12-05"
+        caption: "A wide waterfall spilling over dark rock, a snowy summit beyond the valley"
+        captionZh: "宽阔的瀑布漫过深色岩壁，山谷尽头是雪峰"
+      - src: /img/travel/li-county/20261205-理县-溪流与瀑布.jpg
+        date: "2026-12-05"
+        caption: "A stream rushing toward a small waterfall, bare branches overhead"
+        captionZh: "溪流奔向一道小瀑布，头顶是交错的枯枝"
+      - src: /img/travel/li-county/20261205-理县-雪径与尖峰.jpg
+        date: "2026-12-05"
+        caption: "A trodden snow path leading toward jagged peaks under a deep blue sky"
+        captionZh: "踩实的雪径通向尖削的雪峰，天空湛蓝"
+      - src: /img/travel/li-county/20261205-理县-雪坡游人与尖峰.jpg
+        date: "2026-12-05"
+        caption: "Visitors walking across a snowy slope beneath sharp rocky peaks"
+        captionZh: "游人在雪坡上行走，身后是陡峭的岩峰"
 
   - id: jiuzhaigou
     group: sichuan
