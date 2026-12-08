@@ -74,16 +74,47 @@
       item.markers.eachLayer(marker=>marker.getElement()?.classList.toggle('travel-pin--selected',marker.options.visitId===selectedId && selectedId!==null));
     });
   };
-  const showPhoto = photo => {
+  // Opening a 2400px original is a cold fetch, so the dialog used to paint the
+  // previously opened photo until the new one arrived. Show this photo's own
+  // cached thumbnail immediately, swap in the original once it is decoded, and
+  // warm the neighbouring originals so the next click is instant.
+  const loadingText = text('加载中…','Loading…');
+  const prefetched = new Set();
+  const prefetchPhoto = source => {
+    if (prefetched.has(source)) return;
+    prefetched.add(source);
+    const warm = new Image();
+    warm.decoding = 'async';
+    warm.src = source;
+  };
+  const prefetchAround = (photo, list) => {
+    const index = Array.isArray(list) ? list.indexOf(photo) : -1;
+    if (index < 0) return;
+    [index + 1, index + 2, index - 1].forEach(offset => {
+      const neighbour = list[index + offset];
+      if (neighbour && !window.PhotoPrivacy?.isProtected(neighbour.src)) prefetchPhoto(neighbour.src);
+    });
+  };
+  let photoRequest = 0;
+  const showPhoto = (photo, list) => {
     if (window.PhotoPrivacy?.isProtected(photo.src)) {
       window.PhotoPrivacy.open(photo.src, (zh && photo.captionZh)||photo.caption||'');
       return;
     }
     const image=lightbox.querySelector('[data-travel-lightbox-image]');
     const caption=(zh && photo.captionZh)||photo.caption||'';
-    image.src=photo.src; image.alt=caption || text('旅行照片','Travel photo');
+    const request=++photoRequest;
+    image.src=gridURL(photo.src); image.alt=caption || text('旅行照片','Travel photo');
     lightbox.querySelector('[data-travel-lightbox-caption]').textContent=[caption,formatPhotoDate(photo.date)].filter(Boolean).join(' · ');
-    if(typeof lightbox.showModal==='function') lightbox.showModal();
+    lightbox.dataset.loadingText=loadingText; lightbox.dataset.loading='true';
+    if(typeof lightbox.showModal==='function' && !lightbox.open) lightbox.showModal();
+    const full=new Image();
+    full.decoding='async';
+    const swap=()=>{ if(request!==photoRequest) return; image.src=photo.src; delete lightbox.dataset.loading; };
+    full.onload=()=>{ (typeof full.decode==='function' ? full.decode() : Promise.resolve()).then(swap,swap); };
+    full.onerror=()=>{ if(request===photoRequest) delete lightbox.dataset.loading; };
+    full.src=photo.src;
+    prefetchAround(photo,list);
   };
   const showPlace = (visit,demo=false) => {
     selectedId=visit.id; refreshSelection();
@@ -170,7 +201,7 @@
         }
         const caption=make('span','travel-photo__caption',img.alt);
         if(photo.date){const date=make('time','travel-photo__date',formatPhotoDate(photo.date));date.dateTime=photo.date;caption.append(date)}
-        btn.append(caption);btn.setAttribute('aria-label',(window.PhotoPrivacy?.isProtected(photo.src)?text('回答问题查看人像：','Answer a question to view this portrait: '):text('查看照片：','View photo: '))+[img.alt,formatPhotoDate(photo.date)].filter(Boolean).join(' · '));btn.addEventListener('click',()=>showPhoto(photo));grid.append(btn)
+        btn.append(caption);btn.setAttribute('aria-label',(window.PhotoPrivacy?.isProtected(photo.src)?text('回答问题查看人像：','Answer a question to view this portrait: '):text('查看照片：','View photo: '))+[img.alt,formatPhotoDate(photo.date)].filter(Boolean).join(' · '));btn.addEventListener('click',()=>showPhoto(photo,shown));grid.append(btn)
         });
       };
       if(hasTimeline){
