@@ -15,6 +15,7 @@
 1. 编辑 `liquid-preview/data/travel.yaml`。必要时在 `groups` 添加唯一分组及 `order`、`name`、`nameZh`；在 `visits` 添加唯一 `id`、`group`、`geoGroup`、`name`、`nameZh`、`region`、`regionZh`、`latitude`、`longitude`。无照片时填写 `photos: []`。坐标次序是纬度、经度；GeoJSON 坐标则为经度、纬度。
 2. 将行政区几何作为 Feature 加入 `liquid-preview/static/data/travel-map/visited-areas.geojson`。`properties.id` 必须与地点 `id` 一致，`properties.source` 写明可追溯来源。共享区域的 `visitIds` 应列出实际对应的地点，区域本身另设唯一 ID，并补充中英文名称。保持 GeoJSON 合法，避免重复 ID。
 3. 若提供旅行照片，保留原图；依据原始拍摄时间将网页副本命名为 `拍摄日期-城市-景色.jpg`，同景可附原图编号。检查方向、尺寸和公开元数据；在 `photos` 中填写路径、真实拍摄日期以及一致的中英文说明，必要时补充双语相册名。不要凭文件修改时间推断拍摄日期。
+4. 在 `liquid-preview/data/travelguides/zh.yaml` 和 `en.yaml` 中按相同地点 ID 补充介绍，依次填写小标题和两段正文。历史、人文与景点可以独立于相册，不将未确认的经历写成作者行程。没有照片的地点也要提供介绍。
 
 ## 3. 构建与验证
 
@@ -31,4 +32,4 @@
 
 ## 4. 发布后验收
 
-等待 GitHub Pages 部署完成，使用真实浏览器分别打开线上 `/travel/` 和 `/zh/travel/`，展开地点分组，点击新增地点和地图填色区域，检查中英文名称、地图定位、详情与照片；有照片时再打开和关闭大图。确认语言切换及边界加载正常。若仍显示旧版或出现异常，检查部署状态和缓存并继续排查；未完成线上验收时如实报告。
+等待 GitHub Pages 部署完成，使用真实浏览器分别打开线上 `/travel/` 和 `/zh/travel/`，展开地点分组，点击新增地点和地图填色区域，检查中英文名称、地图定位、详情与照片；有照片时再打开和关闭大图。点击「地点介绍」或「About」，核对对应地点的标题和正文，关闭后检查行程、相册和滚动位置是否保留。确认语言切换及边界加载正常。若仍显示旧版或出现异常，检查部署状态和缓存并继续排查；未完成线上验收时如实报告。

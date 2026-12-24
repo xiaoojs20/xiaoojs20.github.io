@@ -1,0 +1,261 @@
+# Each place ID has a subtitle and two paragraphs, in travel.yaml order.
+beijing:
+  - "Off the imperial axis, into the hutongs"
+  - "A line runs north from Yongdingmen through Tian’anmen, the Forbidden City and Jingshan to the Drum and Bell Towers. Look south from Jingshan and the palace roofs fall neatly into place along the spine of the old capital."
+  - "Turn down a hutong near the Drum Tower and the scale changes. Stone door blocks sit under scholar trees, bicycles lean against courtyard walls, and breakfast shops serve warm bowls of douzhir, a tangy drink made from fermented mung beans."
+datong:
+  - "Carved robes and hand-cut noodles"
+  - "When Datong was Pingcheng, capital of the Northern Wei, sculptors cut the Yungang Grottoes into the hills west of town. Look past the monumental Buddhas to the folds of robes, musical instruments and carved columns for traces of art that travelled the Silk Roads."
+  - "Back in town, the timber halls of Huayan Temple recall the Liao and Jin dynasties. At a noodle shop, a cook shaves strips of dough straight into boiling water. Their curled edges catch the meat sauce."
+taiyuan:
+  - "A spring at Jinci and bridges on the Fen"
+  - "The Fen River divides Taiyuan. Southwest of the city lie the ruins of ancient Jinyang and, at the foot of the hills, Jinci Temple. Dragons coil around the columns of the Holy Mother Hall. Inside, each painted Song dynasty attendant has a gesture and expression of her own."
+  - "From Nanlao Spring, head back to the river to see the bridges light up. For supper, try tijian noodles, plump in the middle with tapered ends, dressed with gravy and a dash of aged Shanxi vinegar."
+pingyao:
+  - "How far could a bank draft travel?"
+  - "On West Street, the Rishengchang draft bank once let merchants deposit silver in one town and collect it in another with a paper draft. For Shanxi traders on long journeys, that saved the trouble of transporting silver under guard."
+  - "Walk behind the counter and then climb the city wall. Across the grey rooftops, narrow shopfronts give way to long sequences of courtyards. Outside town, the flowing robes of the painted figures at Shuanglin Temple seem to catch a breeze."
+chongqing:
+  - "Which floor is the street on?"
+  - "At Chaotianmen, the Yangtze meets the Jialing. Porters once carried goods up long flights of steps from the docks, balancing loads on bamboo poles. Those poles gave the porters their local name, bangbang."
+  - "Follow the hillside paths and a rooftop might open onto another street. Watch the train pass through a building at Liziba, then cross the Yangtze by cable car. From up there, the layers of bridges, ramps and apartment blocks start to make sense."
+kunming:
+  - "Two shores in the City of Spring"
+  - "In winter, people gather at Green Lake to watch black-headed gulls. Musicians and dancers find shade along the shore. On the west side, the yellow walls of the old Yunnan Military Academy recall Kunming’s early modern history."
+  - "At Dianchi Lake the view opens up, with the Western Hills stretched across the water. For a taste of the province, wander through Zhuanxin Market in the morning. In the rainy season, look for the stalls piled with wild mushrooms."
+dali:
+  - "White walls between mountain and lake"
+  - "Villages spread down the gentle slope from the Cangshan range to the western shore of Erhai Lake. Both Nanzhao and the Dali Kingdom had capitals here. North of the old town, the Three Pagodas of Chongsheng Temple rise against the mountains."
+  - "In Xizhou, look for the screen wall opposite the main rooms of a Bai courtyard. Its white surface carries paintings and inscriptions and reflects daylight indoors. Outside, the smell of grilled rice cakes mingles with charcoal smoke."
+lijiang:
+  - "Following the water through Dayan"
+  - "Below Jade Dragon Snow Mountain, channels divide and rejoin in the lanes of Dayan, with little bridges leading to doorsteps. Caravans on the Tea Horse Road once stopped here to trade in Sifang Square."
+  - "The Mu Residence tells the story of Lijiang’s hereditary Naxi rulers. Follow the stone lanes towards Black Dragon Pool. On a clear, still day the mountain, arched bridge and lakeside pavilions all fit into a single reflection."
+shangri-la:
+  - "A highland stop on the caravan road"
+  - "Dukezong climbs a hillside where caravans travelling between Yunnan and Tibet once traded and restocked. Follow the stone lanes up Guishan Hill to see rooftops below and mountains ringing the high plain."
+  - "The gilded roofs of Songzanlin Monastery stand out against the slope. At Napa Lake the shoreline is harder to pin down. Rain spreads water across the basin, and as it recedes, yaks return to graze the exposed meadows."
+tokyo:
+  - "From Edo’s riverbanks to Tokyo’s platforms"
+  - "When Tokyo was Edo, the Tokugawa shoguns made it their political centre. Boats brought timber, rice and fish, and shopping streets grew around the bridges. Walk from Sensoji Temple to the Sumida River and you can still see the city by boat."
+  - "In Shinjuku, directions begin with a station exit. Little izakaya tuck under the towers. As the evening crowds pour through the crossings, lamps come on one by one down the alleys."
+kamakura:
+  - "Hills on three sides, sea on the fourth"
+  - "Between wooded hills and Sagami Bay, the Kamakura shogunate established a warrior government. From Tsurugaoka Hachimangu Shrine, Wakamiya Oji runs straight towards the sea while smaller paths wind into the hills to old temples."
+  - "In Hase, the bronze Great Buddha sits in the open air. Nearby, the Enoden train squeezes between houses. Heading west, the view suddenly fills with light as the tracks reach the coast."
+osaka:
+  - "From riverside warehouses to hot griddles"
+  - "In the Edo period, rice and goods arrived by water from across Japan. Regional lords kept warehouses around Nakanoshima. From a bridge you can still trace the long, narrow island between the two rivers."
+  - "At Dotonbori, neon signs spill into the canal. In a side-street okonomiyaki shop, shredded cabbage and batter sizzle on the griddle. The heat sets a scattering of bonito flakes curling and swaying."
+kyoto:
+  - "Deep houses on a grid of streets"
+  - "The street grid of Heian-kyo still shapes central Kyoto. Behind the wooden lattices of a machiya townhouse, narrow rooms often run deep into the block, broken by a tiny courtyard open to the sky."
+  - "The wooden stage at Kiyomizu-dera projects over the slope, looking above the treetops towards town. By evening, people settle in little groups along the Kamo River to talk and watch the light fade."
+uji:
+  - "Tea on the banks of the Uji"
+  - "Heian courtiers built retreats beside the Uji River. One became Byodoin Temple. Across the pond, the galleries of its Phoenix Hall and their reflections spread like a pair of wings."
+  - "Tea shops line the approach to Uji Bridge. Growers shade the leaves destined for matcha before harvest. Once the tea is milled to a fine powder and whisked into water, you drink the leaf itself."
+nara:
+  - "Deer on the shrine path"
+  - "Nara was once home to Japan’s capital, Heijo-kyo. At Todaiji Temple, a great bronze Buddha sits on a lotus pedestal. The massive timber columns and Great South Gate give a sense of the scale of the undertaking."
+  - "Cross Nara Park towards Kasuga Taisha and the stone lanterns draw closer together. Deer, regarded here as messengers of the gods, graze beside the path and peer out between the mossy lanterns."
+jeju:
+  - "Wind through black stone walls"
+  - "Hallasan rises at the centre of Jeju. Islanders gathered dark volcanic stones to build field walls with gaps that let the wind through. At Seongsan Ilchulbong, a volcanic crater stands out against the sea."
+  - "Along the coast, generations of haenyeo have passed down the art of diving on a single breath for abalone and sea snails. When they surface, they exhale with a long, distinctive whistle."
+vladivostok:
+  - "Where the railway meets the Pacific"
+  - "Vladivostok’s station stands close to the docks. Here the Trans-Siberian Railway reaches the Pacific coast. Step out past the station’s turrets and arched windows and ships in the harbour are already in sight."
+  - "Streets rise and fall with the hills. Ride the funicular and look down from the Eagle’s Nest area. A cable-stayed bridge, dock cranes and crowded rooftops line the long inlet of Golden Horn Bay."
+yili:
+  - "A valley open to the west"
+  - "Moist air from the west and snowmelt from the Tian Shan sustain pastures, orchards and fields in the Ili Valley. At Huiyuan, once the seat of the Qing general of Ili, a bell and drum tower still marks the centre of town."
+  - "In Yining’s Liuxing Street district, lanes radiate out past courtyard houses. The scent of fresh bread drifts through the shade, and a collection of accordions offers a different way to hear the valley."
+xinyuan:
+  - "Up the Künes River to summer pasture"
+  - "The Künes River winds through the Nalati grasslands in Xinyuan. Look uphill from the valley and open slopes give way to dark spruce forests, then to high meadows scattered with wildflowers."
+  - "Herders have followed water and grass here for centuries. Kazakh families move livestock with the seasons, taking cattle and sheep uphill in summer. The place visitors call the Sky Grassland is one stop on that annual journey."
+gongliu:
+  - "Wild fruit among the pastures"
+  - "At Kuerdening in Gongliu, dense stands of Schrenk’s spruce open onto pasture. Generous rain and snow in the western Tian Shan support both conifers and groves of wild fruit trees."
+  - "In Wild Walnut Valley, branches knit together overhead. People here have used walnut wood for household tools and the green husks for dye. There was a use for much more than the kernel."
+zhaosu:
+  - "Hoofbeats on the old Xiata trail"
+  - "On the Zhaosu plateau, horses graze against a backdrop of snowy peaks. Horse breeding has deep roots here. In summer, yellow rapeseed flowers draw a bright line between cultivated fields and pasture."
+  - "Up the Xiata Valley, a glacier lies tucked between the peaks. Travellers once crossed the Tian Shan here on the route between Ili and southern Xinjiang. A look up at the snowy ridge gives some idea of the journey."
+jinan:
+  - "Springs in the lanes, lotus on the lake"
+  - "Rain sinks into cracks in the limestone hills south of Jinan and surfaces again in town. Three jets bubble up at Baotu Spring, while water pours from carved stone heads at Black Tiger Spring."
+  - "Follow Qushuiting Street to Daming Lake and little channels turn past doorsteps. The hills and water that writer Lao She described in winter take on a different character in summer, with lotus blooms and the shade of willows."
+hong-kong:
+  - "The slow crossing of Victoria Harbour"
+  - "Victoria Harbour separates Hong Kong Island from Kowloon. Shipping and trade bound the two shores together. The Star Ferry has long linked Central and Tsim Sha Tsui. On the lower deck you can hear water slap against the hull."
+  - "Follow the tram tracks west on the island. Office towers gradually give way to dried seafood shops and herbalists in Sheung Wan. A double-decker tram rings its bell and pedestrians pause to let it pass."
+macao:
+  - "Following the waves in the pavement"
+  - "Waves of black and white paving stones lead out of Senado Square into the lanes. Centuries of maritime trade brought different faiths together in Macao. A small temple to Na Tcha stands right beside the Ruins of St Paul’s."
+  - "Off the busy souvenir streets, old bakeries smell of almond biscuits. Walk towards A-Ma Temple and the Inner Harbour and fishing boats, markets and waterfront shops bring the city back to the sea."
+chengde:
+  - "Southern gardens beyond the Great Wall"
+  - "Qing emperors came to Chengde to escape the summer heat, conduct state business and receive visiting princes. The Mountain Resort follows the hills, with causeways, islands and pavilions inspired by the gardens south of the Yangtze."
+  - "Where the lakes give way to open grass, the Outlying Temples come into view. The great red terrace of Putuo Zongcheng Temple climbs the hillside, high above the low contours of the imperial gardens."
+harbin:
+  - "Fresh bread by the Songhua"
+  - "The Chinese Eastern Railway turned Harbin into a transport hub, bringing craftspeople, merchants and new foods. Look up from the paving stones of Central Street to see domes, balconies and elaborate window frames."
+  - "Pick up a heavy round loaf of Russian-style dalieba bread on the way from Saint Sophia Cathedral to the Songhua River. When the river freezes, skaters and families pulling sledges take to the ice."
+changsha:
+  - "Across the Xiang, from scholars to street stalls"
+  - "At the foot of Yuelu Mountain on the west bank, scholars have taught at Yuelu Academy since the Northern Song. Across Orange Isle lies the old city. At Hunan Museum, gauze and lacquerware from the Mawangdui Han tombs reach back another thousand years."
+  - "After dark near Pozi Street, sticky rice cakes brown in syrup and fried stinky tofu gets a ladle of chilli sauce. Walk down to the river for a breeze and the lights of both banks."
+jingdezhen:
+  - "How many hands make a bowl?"
+  - "Clay is washed, thrown and trimmed. The pot is painted, glazed and fired. In the porcelain workshops that grew along the Chang River, each task became a speciality. A single bowl could pass through many hands."
+  - "At the Imperial Kiln Museum, vessels pieced together from discarded shards reveal what potters once rejected. At Taoxichuan, young ceramicists sell their own cups among the old factory buildings and chimneys."
+nanjing:
+  - "Names in the city wall"
+  - "Nanjing’s Ming wall follows the contours of hills and water. Some bricks still bear the names of makers and places of origin. Pass through the successive courtyards of Zhonghua Gate to the Qinhuai River, once busy with trading boats and scholars."
+  - "The Jiangnan Examination Hall stands by the Confucius Temple, with the courtyards of Laomendong across the river. For a quieter walk, follow Xuanwu Lake and trace the wall beyond the lotus leaves towards the hills."
+xian:
+  - "Tang avenues and Ming walls"
+  - "In Tang dynasty Chang’an, avenues divided the capital into wards. At Ci’en Temple, home of the Giant Wild Goose Pagoda, Xuanzang translated Buddhist scriptures. The wall enclosing the old city today dates largely to the Ming."
+  - "From the Bell Tower, walk past the Drum Tower into the Muslim Quarter for pomegranate juice, grilled meat and sizzling chilli oil. Allow time for lamb paomo. The first job is to tear the flatbread into tiny pieces for your bowl."
+yanan:
+  - "Arched doorways in the loess hills"
+  - "The Yan River curves around Pagoda Hill beneath rows of arched doorways. In northern Shaanxi, families cut homes into the loess. Thick earth softens summer heat and winter cold, and a level patch outside makes a courtyard."
+  - "At Yangjialing and Zaoyuan, cave rooms preserve offices and living quarters from the years when Yan’an housed the Chinese Communist Party leadership. The long final notes of a local xintianyou folk song seem to carry across the ravines."
+jinjiang:
+  - "A stone bridge and red brick homes"
+  - "In the Southern Song, builders laid a long stone bridge between Anhai in Jinjiang and Shuitou in Nan’an. Walking Anping Bridge today means crossing slab after slab of granite, with pavilions breaking up the journey."
+  - "In Wudianshi, swallowtail roof ridges rise above red brick homes beside mansions with Western-style doors and windows. People who left Jinjiang to earn a living in Southeast Asia brought designs home and built them into the neighbourhood."
+quanzhou:
+  - "A sea breeze through old Zayton"
+  - "In the Song and Yuan dynasties, ships loaded and unloaded porcelain, silk and spices at Quanzhou, known to foreign traders as Zayton. On Tumen Street, the stone gate of Qingjing Mosque stands a short walk from the roof ridges of Guanyue Temple."
+  - "The twin pagodas of Kaiyuan Temple rise above West Street. If you hear a nanyin ensemble down a lane, pause to listen to the exchange between a horizontally held pipa and a bamboo flute."
+ordos:
+  - "Sand and grass inside the Yellow River bend"
+  - "The Ordos Plateau sits inside a great northern bend of the Yellow River. The Kubuqi Desert follows its northern edge. At Resonant Sand Bay, wind carves the dunes into sharp ridges of light and shade."
+  - "In Ejin Horo Banner, golden domes rise above the grassland at the Mausoleum of Genghis Khan. Mongolian ceremonies honouring him continue here, with ritual songs passed down through generations of custodians."
+qingdao:
+  - "Red roofs sloping down to the sea"
+  - "Qingdao’s old streets, churches and houses trace the hills above the bay. Many date from the opening of the port and the period of German colonial rule. From Xiaoyushan, red roofs seem to run all the way to the water."
+  - "Huilan Pavilion stands over the sea at the end of Zhanqiao Pier. Further east, the leafy avenues of Badaguan lead to No. 2 Bathing Beach. On summer evenings, shops even sell fresh draught beer in bags to carry home."
+taian:
+  - "From Dai Temple to the Gate of Heaven"
+  - "Tai’an grew at the foot of Mount Tai. Emperors stopped at Dai Temple on their ceremonial visits. Inside Tiankuang Hall, a mural follows the mountain god and a vast procession out on a journey and back to the palace."
+  - "Above the Red Gate, inscriptions from generations of travellers flank the steps. At the Eighteen Bends the staircase seems to hang from the rock, with the Southern Gate of Heaven framed between two peaks."
+guangzhou:
+  - "Tea beneath the arcades"
+  - "Guangzhou has traded by sea along the Pearl River for centuries. Merchants once handled foreign trade around the Thirteen Factories. In Xiguan, covered walkways link shopfronts into long corridors sheltered from sun and rain."
+  - "Order a pot of tea and two baskets of dim sum. There is time for a refill after the paper is read. At the Chen Clan Academy, ceramic figures crowd the roof ridges like a Cantonese opera troupe on stage."
+shenzhen:
+  - "Walled towns and a changing bay"
+  - "Shenzhen’s story goes back to Nantou, once the seat of Xin’an County. Narrow lanes and old houses survive around its gate. Further east, Dapeng Fortress was built to defend the coast during the Ming dynasty."
+  - "After the Special Economic Zone was established, newcomers brought the flavours of their home towns to Shenzhen’s urban villages. At dusk along Shenzhen Bay, shorebirds feed on the mudflats as office lights come on behind them."
+zhangzhou:
+  - "From the river port to earthen homes"
+  - "The Jiulong River flows through Zhangzhou. At Yuegang, merchant ships once set sail for overseas ports during the Ming dynasty. In the old town, stone arches face arcades and red brick houses, with braised noodles and soft tofu sold near temples."
+  - "West in the hills of Nanjing County, square and round tulou cluster on the slopes of Tianluokeng. Inside the thick earthen walls, tiers of wooden galleries link the doors of many households."
+fuzhou:
+  - "Lanes in the shade of banyans"
+  - "Fuzhou is known as the City of Banyans. In Three Lanes and Seven Alleys, white saddle-shaped walls hide courtyards off Nanhou Street. The home of revolutionary Lin Juemin gives a familiar name from modern history a doorway and a courtyard."
+  - "Along the Min River at Yantai Hill, former consulates and villas recall the opening of the port. Back in the lanes, bite into a fish ball to find a meat filling, then try the lighter fragrance of jasmine tea."
+shantou:
+  - "Streets fanning out from Little Park"
+  - "Streets radiate from the Sun Yat-sen Memorial Pavilion in Shantou’s Little Park district. Arcaded buildings bend around the corners. Many Chaoshan emigrants sailed from this port to Southeast Asia, sending letters and money home through qiaopi agencies."
+  - "Small tea sets sit in old shopfronts, tiny cups filled in turn for Chaoshan gongfu tea. At the waterfront promenade, watch the ferry make its way across the inner bay."
+xiamen:
+  - "Two islands across a narrow channel"
+  - "Just across the Lujiang Channel from Xiamen Island lies Gulangyu. After the port opened to foreign trade, merchants and returning overseas Chinese built homes there. Hillside paths wind between gardens, churches and old villas."
+  - "Back on Xiamen Island, the Eighth Market sells the day’s catch. Choose your own toppings for a bowl of shacha noodles nearby. Along the coastal road, wind and waves gradually drown out the market sounds."
+shanghai:
+  - "Two eras on the Huangpu"
+  - "The Huangpu bends along the Bund. Former banks, the Customs House and shipping offices line the west bank. Across the river, the towers of Lujiazui rise where Pudong once had wharves and factories."
+  - "A few streets inland, the city narrows to the width of a stone-framed doorway in a shikumen lane. At breakfast, a cook lifts the lid on a pan of golden-bottomed shengjian buns flecked with sesame and spring onions."
+zibo:
+  - "From the capital of Qi to Boshan’s furnaces"
+  - "Zibo’s districts have distinct histories. Linzi was the capital of Qi, and ritual bronzes tell of its grandeur. The old shop signs along Zhoucun’s main street recall a later age of commerce."
+  - "In Boshan, artisans soften glass over a flame and draw it into birds and flowers, a craft known as liuli. At the table, look for suguo, a dish of cabbage, fish, meat and lotus root layered in a pot and braised slowly."
+qinhuangdao:
+  - "Where the Great Wall meets the sea"
+  - "At Shanhaiguan, a narrow passage runs between the Yan Mountains and the Bohai Sea. A Ming fortress guarded the route. To the south at Laolongtou, the stone ramparts of the Great Wall reach into the waves."
+  - "West along the coast, summer villas sit among the pines of Beidaihe. At Dove Nest, the falling tide uncovers broad mudflats where migrating birds feed along the waterline."
+tianjin:
+  - "Around the bends of the Hai River"
+  - "Canal grain barges met seagoing traders in Tianjin. Wharves and markets grew around the confluence at Sanchahekou. Follow the Hai River past Jingang and Jiefang bridges and the buildings seem to change style at every bend."
+  - "In the Five Great Avenues district, slow down for the brickwork, terraces and turrets of old villas. At a teahouse hosting xiangsheng comedy, a quick remark from the audience might set up the next joke on stage."
+shenyang:
+  - "From an imperial court to factory floors"
+  - "Before the Qing court moved to Beijing, Shenyang was known as Shengjing. At the Mukden Palace, ten pavilions fan out before Dazheng Hall, reflecting the early political organisation of the Eight Banners."
+  - "In Tiexi, machine tools, cranes and foundry equipment tell the story of an industrial city. After the China Industrial Museum, try a local favourite, chicken frames seasoned so well that picking the meat from the bones is half the pleasure."
+yanji:
+  - "Morning at the Water Market"
+  - "The Burhatong River runs through Yanji, capital of Yanbian Korean Autonomous Prefecture. Signs pair Chinese characters with Korean script, and conversation at the market moves easily between the two languages."
+  - "The morning Water Market offers pounded rice cakes, stuffed blood sausage and bowls of seasoned vegetables. At the Chinese Korean Folk Park, look for the eaves and heated floors of traditional houses. In summer, finish with cold noodles in a tangy, slightly sweet broth."
+hunchun:
+  - "Looking downstream at Fangchuan"
+  - "Hunchun borders Russia and North Korea. At Fangchuan the Tumen River winds below the hills. In the distance, a railway bridge links the Russian and North Korean banks, and the river continues towards the sea."
+  - "Cross-border trade shows up in town as well. Shop signs carry Chinese, Korean and Russian lettering. Meals might include Korean rice cakes and kimchi alongside seafood brought through the border crossings."
+lanzhou:
+  - "A river crossing and a bowl of noodles"
+  - "Lanzhou stretches along the Yellow River in a narrow valley between mountains. A floating bridge once linked the two banks here. From the iron span of Zhongshan Bridge, White Pagoda Hill rises straight ahead."
+  - "At breakfast, choose the width of your beef noodles, from hair-thin strands to flat ribbons. Then follow the river past turning waterwheels and tea stalls where drinkers use the lids of their bowls to sweep the leaves aside."
+urumqi:
+  - "Snow peaks from Red Hill"
+  - "Ürümqi lies at the northern foot of the Tian Shan. At Red Hill Park, a Qing brick pagoda stands above rust-coloured rock. On clear days, the snows of Bogda Peak rise beyond the city skyline."
+  - "Excavated textiles at the Xinjiang Museum carry patterns that travelled the old Silk Roads. Around Erdaoqiao, stalls stack rounds of freshly baked naan and dried-fruit sellers set out raisins in a whole spectrum of colours."
+haikou:
+  - "Afternoon tea under the arcades"
+  - "Haikou grew around a port near the mouth of the Nandu River. Arcades along Zhongshan Road shelter pedestrians from sudden downpours. Look up at the gables and window frames for designs brought home from Southeast Asia."
+  - "At Shuixiangkou, peppery soup is served with rice. Later, settle into a local laoba tea shop with a pot of tea and a few snacks. Around you, people read newspapers and trade neighbourhood news in Hainanese."
+hohhot:
+  - "Tea and lamb dumplings in the old town"
+  - "Hohhot’s old town goes back to the Ming settlement of Guihua. Lanes run along the walls of Dazhao Temple. Inside, a silver Buddha, coiling dragons and painted murals bring several crafts together in one hall."
+  - "Near Saishang Old Street, mornings begin with tea and shaomai. Thin wrappers gather into frills above a filling of lamb and spring onions. With pot after pot of tea, breakfast can stretch almost to noon."
+ulanqab:
+  - "Volcanoes on the grassland"
+  - "North of Jining, the Ulan Hada volcanoes rise from open grassland. From a distance their summits look sliced flat. Closer up, the rims of craters take shape and dark lava lies scattered over the slopes."
+  - "Farming and herding meet in Ulanqab. After the high meadows of Huitengxile, try youmian wowo. Cooks press oat dough into thin sheets with the palm of a hand, roll them up and stand them in a steamer like cells of a honeycomb."
+chengdu:
+  - "An afternoon measured in moving shade"
+  - "The Dujiangyan irrigation system carries water from the Min River across the fertile Chengdu Plain. West of the city centre, bamboo and little bridges at Du Fu’s Thatched Cottage recall the quiet spring rain of his poetry."
+  - "In an open-air teahouse in People’s Park, bamboo chairs edge into the shade and lidded bowls get another splash of hot water. Friends trade stories, someone has their ears cleaned, and the chess players next door take their time over a move."
+li-county:
+  - "Water beneath a stone village"
+  - "The Zagunao River cuts through Li County, past Tibetan and Qiang villages. At Taoping, stone houses and watchtowers connect. Lanes sometimes duck beneath buildings, and water runs audibly through channels underfoot."
+  - "Upstream, the stone walls of Ganbao Tibetan village climb the slope in tiers. In Bipeng Valley, broadleaf woodland gives way to conifers higher up. In autumn the lakes reflect the colours of the forest."
+jiuzhaigou:
+  - "Nine villages and a chain of lakes"
+  - "Jiuzhaigou takes its name from nine Tibetan villages. Locally the mountain lakes are called haizi. Water gathers behind natural travertine barriers, then spills over their edges in waterfalls on its way down the valleys."
+  - "At Five Flower Lake, submerged tree trunks look close enough to touch. At Nuorilang Falls, the water spreads into a broad white curtain. In autumn, Shuzheng Valley has two forests of colour, one on the shore and another in the water."
+huanglong:
+  - "Stairways built by water"
+  - "Below Xuebaoding Peak, mineral-rich water leaves calcium carbonate on the slopes of Huanglong Valley. Over time it builds low golden rims. From above, the closely packed Five-Colour Pools each hold a different shade of blue or green."
+  - "Old Huanglong Temple among the trees recalls a tradition of pilgrimage. Down the valley, water rests in still pools, then spreads into a thin sheet sliding over the broad golden terraces of Jinsha Pudi."
+dalian:
+  - "Streetcars and sea air"
+  - "Modern Dalian grew with its port and railway. Streets radiate from Zhongshan Square. The banks and former offices around it recall the periods of Russian and Japanese control of the port."
+  - "Listen to the wheels of a vintage tram on the rails, then head for coastal Binhai Road. Hills crowd the shore. At each bend, rocks, small coves and distant ships emerge from behind the trees."
+changbai-mountain:
+  - "Sky in a volcanic crater"
+  - "Heaven Lake fills a volcanic caldera on Changbai Mountain. Peaks encircle deep blue water. Wind pushes cloud over the rim, revealing a corner of the lake one moment and hiding it entirely the next."
+  - "Water escapes through a gap to the north and tumbles over Changbai Falls. Lower down, birches give way to mixed forests of conifers and broadleaf trees. Searching these woods for wild ginseng was traditionally known as fangshan."
+zhuhai:
+  - "From Tangjia’s gardens to the shore"
+  - "Tangjia Bay on the west side of the Pearl River estuary preserves the homes of prominent figures in modern Chinese history. In Gongleyuan, statesman Tang Shaoyi planted species from overseas beside the ponds and shade trees of a Lingnan garden."
+  - "South along Lovers’ Road, two white shells on Yeli Island form the Zhuhai Opera House. On windy days waves break over the shoreline rocks as boats pass between the islands."
+pingtan:
+  - "Stones to hold the tiles down"
+  - "Pingtan has strong winds and plenty of coastal granite. Fishing families in Beigang built thick stone walls and weighed down the roof tiles with rows of rocks. Their stone houses step down the slope towards the sea."
+  - "From the wind turbines in the north to Longwangtou Beach, rocky headlands give way to gentle stretches of sand. On the right night, bioluminescent plankton edge the breaking waves in blue."
+sayram-lake:
+  - "A high lake on the road to Ili"
+  - "Sayram Lake lies among the Tian Shan peaks, across Guozigou from the Ili Valley. An old postal route ran along the shore. Travellers and herders knew the lake by another name too, Santai Haizi."
+  - "Look down from Songshutou and pale turquoise near the shore deepens to blue as the lake bed falls away. In early summer wildflowers open among the new grass while snow still bands the mountains across the water."
+baotou:
+  - "From river trade to steelworks"
+  - "Donghe in old Baotou grew where Yellow River shipping met grassland trade routes. Migrants heading west brought grain, crafts and noodle dishes, while hides and wool passed through the town. Steelmaking later drew the city westwards."
+  - "At Nanhai Wetland, a former channel of the Yellow River left open water and reeds. North in the Daqing Mountains, the white halls of Wudangzhao Monastery rise in terraces up a quiet valley."
+shishi:
+  - "A stone tower to steer by"
+  - "Shihu village in Shishi faces Quanzhou Bay. During the Song and Yuan dynasties, sailors used Liusheng Pagoda as a landmark on their way in and out of port. Up close, its granite mimics the brackets and flying eaves of a timber building."
+  - "Further south, the old garrison town of Yongning recalls Ming coastal defences. Boats still come and go at Xiangzhi fishing harbour. Inland, fabric shops and garment markets connect the town to distant places in another way."

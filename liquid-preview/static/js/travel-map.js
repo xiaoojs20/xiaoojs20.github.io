@@ -7,6 +7,9 @@
   const visits = Array.isArray(data.visits) ? data.visits.filter(v => v && v.latitude != null && v.longitude != null && v.latitude !== '' && v.longitude !== '' && Number.isFinite(Number(v.latitude)) && Number.isFinite(Number(v.longitude)) && Math.abs(Number(v.latitude)) <= 90 && Math.abs(Number(v.longitude)) <= 180) : [];
   const content = app.querySelector('[data-travel-content]');
   const reset = app.querySelector('[data-travel-reset]');
+  const guideButton = app.querySelector('[data-guide-open]');
+  const guide = document.getElementById('travel-guide');
+  const guides = JSON.parse(document.getElementById('travel-guides').textContent);
   const lightbox = document.querySelector('[data-travel-lightbox]');
   const nameOf = v => (zh && v.nameZh) || v.name || '';
   const regionOf = v => (zh && v.regionZh) || v.region || '';
@@ -116,8 +119,23 @@
     full.src=photo.src;
     prefetchAround(photo,list);
   };
+  // Keep the current timeline, filter and photo scroll position intact under the dialog.
+  guideButton.addEventListener('click',()=>{
+    const visit = visits.find(v=>v.id===selectedId);
+    if(!visit || !guides[visit.id])return;
+    const [subtitle, ...paragraphs] = guides[visit.id];
+    guide.querySelector('#guide-title').textContent = nameOf(visit);
+    guide.querySelector('[data-guide-subtitle]').textContent = subtitle;
+    guide.querySelector('[data-guide-copy]').replaceChildren(...paragraphs.map(p=>make('p','',p)));
+    guide.showModal();
+    guide.querySelector('.travel-guide-body').scrollTop = 0;
+  });
+  guide.addEventListener('click',event=>{if(event.target===guide)guide.close()});
+  guide.addEventListener('close',()=>guideButton.focus({preventScroll:true}));
   const showPlace = (visit,demo=false) => {
     selectedId=visit.id; refreshSelection();
+    guideButton.hidden = demo || !guides[visit.id];
+    guideButton.setAttribute('aria-label',text(`地点介绍：${nameOf(visit)}`,`About ${nameOf(visit)}`));
     reset.hidden=false; content.replaceChildren();
     const heading=make('div','travel-place-heading');
     if(demo)heading.append(make('span','travel-detail-label',text('示例 · 非真实行程','Example · not a real trip')));
@@ -250,7 +268,15 @@
     const markers=L.layerGroup().addTo(map);maps[scope]={map,markers};
     visits.forEach(v=>{
       const icon=markerIcon();
-      L.marker([Number(v.latitude),Number(v.longitude)],{icon,title:nameOf(v),alt:nameOf(v),keyboard:true,visitId:v.id}).addTo(markers).on('click',()=>onSelect(v));
+      L.marker([Number(v.latitude),Number(v.longitude)],{icon,title:nameOf(v),alt:nameOf(v),keyboard:true,visitId:v.id}).addTo(markers)
+        .on('click',()=>onSelect(v))
+        .on('keydown',event=>{
+          const key=event.originalEvent.key;
+          if(key!=='Enter' && key!==' ')return;
+          L.DomEvent.stop(event.originalEvent);
+          onSelect(v);
+          (guideButton.hidden?reset:guideButton).focus({preventScroll:true});
+        });
     });
   });
   app.querySelectorAll('[data-travel-country]').forEach(button=>button.addEventListener('click',()=>{
@@ -288,6 +314,7 @@
   const showList = () => {
     selectedId=null; refreshSelection();
     if(demoMarker){maps.combined.markers.removeLayer(demoMarker);demoMarker=null}
+    guideButton.hidden=true;
     reset.hidden=true;content.replaceChildren();content.append(make('h2','',text('每一段旅程','Every journey')));
     content.append(make('p','',visits.length?text('展开国家和地区，选择一个地点查看照片。','Open a country or region and choose a place to view its photos.'):text('旅行记录还在慢慢整理。','My travel journal is still taking shape.')));
     const countries=new Map();

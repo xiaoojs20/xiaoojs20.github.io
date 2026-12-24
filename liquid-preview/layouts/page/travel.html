@@ -33,11 +33,35 @@
       <p class="travel-map-error" data-travel-error hidden>{{ cond $zh "地图边界暂时无法加载，地点列表仍可使用。" "Map boundaries are unavailable right now. You can still use the place list." }}</p>
     </section>
     <aside class="travel-panel" aria-live="polite">
-      <div class="travel-panel-top"><button type="button" class="travel-reset" data-travel-reset hidden>{{ cond $zh "返回列表" "All places" }}</button></div>
+      <div class="travel-panel-top">
+        <button type="button" class="travel-guide-open" data-guide-open aria-haspopup="dialog" aria-controls="travel-guide" hidden>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>
+          {{ cond $zh "地点介绍" "About" }}
+        </button>
+        <button type="button" class="travel-reset" data-travel-reset hidden>{{ cond $zh "返回列表" "All places" }}</button>
+      </div>
       <div data-travel-content></div>
     </aside>
   </div>
 </article>
+<dialog class="travel-guide" id="travel-guide" aria-labelledby="guide-title">
+  <div class="travel-guide-paper">
+    <form method="dialog"><button class="travel-guide-close" aria-label="{{ cond $zh "关闭介绍" "Close introduction" }}" autofocus>×</button></form>
+    <div class="travel-guide-body">
+      <header>
+        <svg class="travel-guide-stamp" viewBox="0 0 82 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="32" cy="32" r="30"/><circle cx="32" cy="32" r="26" stroke-dasharray="1 3"/>
+          <circle cx="41" cy="22" r="5"/><path d="m11 39 14-20 14 20m-9-12 5 1m-14-3 4 3 4-3m4 6 5-3 9 11M12 39h39M20 44h25m-19 5h11"/>
+          <path d="M50 27q7-4 15 0t15 0m-30 5q7-4 15 0t15 0m-30 5q7-4 15 0t15 0"/>
+        </svg>
+        <h2 id="guide-title"></h2>
+        <div data-guide-subtitle></div>
+      </header>
+      <div data-guide-copy></div>
+    </div>
+  </div>
+</dialog>
+<script id="travel-guides" type="application/json">{{ index hugo.Data.travelguides (cond $zh "zh" "en") | jsonify | safeJS }}</script>
 <dialog class="travel-lightbox" data-travel-lightbox aria-label="{{ cond $zh "查看照片" "View photo" }}"><button class="travel-lightbox-close" data-travel-close aria-label="{{ cond $zh "关闭照片" "Close photo" }}">×</button><img alt="" data-travel-lightbox-image><p data-travel-lightbox-caption></p></dialog>
 <script id="travel-data" type="application/json">{{ $travel | jsonify | safeJS }}</script>
 {{ partial "photos/privacy.html" . }}
