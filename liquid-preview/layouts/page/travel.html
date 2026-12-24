@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="{{ "css/travel-map.css" | relURL }}?v={{ readFile "static/css/travel-map.css" | crypto.SHA256 }}">
 <article class="travel-shell" data-travel-app data-language="{{ cond $zh "zh" "en" }}" data-map-version="{{ $mapVersion }}">
   <header class="travel-intro">
-    <span class="travel-eyebrow">{{ cond $zh "THE PLACES I’VE BEEN" "THE PLACES I’VE BEEN" }}</span>
+    <span class="travel-eyebrow">MY TRAVEL MAP</span>
     <h1>{{ cond $zh "旅行地图" "A map of my travels" }}</h1>
     <p>{{ cond $zh "把走过的地方，和沿途的故事慢慢收藏起来。" "A little collection of places, pictures, and stories from along the way." }}</p>
   </header>
@@ -22,14 +22,27 @@
             (dict "id" "japan" "flag" "🇯🇵" "name" "Japan" "nameZh" "日本")
             (dict "id" "south-korea" "flag" "🇰🇷" "name" "South Korea" "nameZh" "韩国")
             (dict "id" "russia" "flag" "🇷🇺" "name" "Russia" "nameZh" "俄罗斯") }}
+          {{ range $id, $group := $travel.groups }}
+            {{ if $group.flag }}
+              {{ $destinations = $destinations | append (merge $group (dict "id" $id)) }}
+            {{ end }}
+          {{ end }}
           {{ range $destinations }}
             {{ $name := cond $zh .nameZh .name }}
-            <button type="button" class="travel-map-flag" data-travel-country="{{ .id }}" aria-controls="travel-map" aria-label="{{ cond $zh (printf "缩放到%s" $name) (printf "Zoom to %s" $name) }}" title="{{ $name }}"><span aria-hidden="true">{{ .flag }}</span></button>
+            <button type="button" class="travel-map-flag" {{ if .bounds }}hidden{{ end }} data-travel-country="{{ .id }}" aria-controls="travel-map" aria-label="{{ cond $zh (printf "缩放到%s" $name) (printf "Zoom to %s" $name) }}" title="{{ $name }}"><span aria-hidden="true">{{ .flag }}</span></button>
           {{ end }}
         </div>
       </div><span data-travel-count></span></div>
       <div id="travel-map" class="travel-map" data-map="combined" role="region" aria-label="{{ cond $zh "全部旅行地点地图" "Map of all travel destinations" }}"></div>
-      <p class="travel-map-hint">{{ cond $zh "拖动或缩放地图 · 点击区域或地点查看相册" "Drag or zoom to explore · Select an area or marker to see its album" }}</p>
+      <div class="travel-map-hint">
+        <div class="travel-legend">
+          <span>{{ cond $zh "已到访" "Visited" }} <b data-visited-count></b></span>
+          <button class="travel-switch" type="button" role="switch" aria-checked="false" aria-controls="travel-map travel-places" data-show-planned>
+            {{ cond $zh "显示待出行" "Show planned" }} <b data-planned-count></b>
+          </button>
+        </div>
+        <span>{{ cond $zh "点击区域或图钉查看详情" "Select an area or pin for details" }}</span>
+      </div>
       <p class="travel-map-error" data-travel-error hidden>{{ cond $zh "地图边界暂时无法加载，地点列表仍可使用。" "Map boundaries are unavailable right now. You can still use the place list." }}</p>
     </section>
     <aside class="travel-panel" aria-live="polite">
@@ -40,7 +53,7 @@
         </button>
         <button type="button" class="travel-reset" data-travel-reset hidden>{{ cond $zh "返回列表" "All places" }}</button>
       </div>
-      <div data-travel-content></div>
+      <div id="travel-places" data-travel-content></div>
     </aside>
   </div>
 </article>

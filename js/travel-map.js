@@ -51,15 +51,37 @@
     return months.map(formatMonth).join(zh ? '、' : ', ');
   };
   const make = (tag, cls, value) => { const e=document.createElement(tag); if(cls)e.className=cls; if(value)e.textContent=value; return e; };
-  const markerIcon = (demo=false) => L.divIcon({className:'travel-pin'+(demo?' travel-pin--demo':''),html:'<svg aria-hidden="true" viewBox="0 0 24 30"><path d="M12 1C6 1 2 5.5 2 11c0 7 10 17 10 17s10-10 10-17C22 5.5 18 1 12 1Z"/><circle cx="12" cy="11" r="3"/></svg>',iconSize:[16,20],iconAnchor:[8,18]});
+  // Derive status from the whole destination, never the currently filtered album.
+  const plannedIds = new Set(visits.filter(v=>!photosOf(v).length).map(v=>v.id));
+  const isPlanned = v => plannedIds.has(v.id);
+  const plannedLabel = text('待出行','Planned');
+  const markerIcon = (status='visited') => L.divIcon({className:'travel-pin travel-pin--'+status,html:'<svg aria-hidden="true" viewBox="0 0 24 30"><path d="M12 1C6 1 2 5.5 2 11c0 7 10 17 10 17s10-10 10-17C22 5.5 18 1 12 1Z"/><circle cx="12" cy="11" r="3"/></svg>',iconSize:[16,20],iconAnchor:[8,18]});
   const countText = n => text(`${n} 个地点`, `${n} ${n===1?'place':'places'}`);
   const photoCountText = n => text(`${n} 张照片`, `${n} ${n===1?'photo':'photos'}`);
-  app.querySelector('[data-travel-count]').textContent=countText(visits.length);
+  const plannedSwitch=app.querySelector('[data-show-planned]');
+  plannedSwitch.hidden=!plannedIds.size;
+  let showPlanned=false;
+  const visible=v=>showPlanned || !isPlanned(v);
+  const updateCounts=()=>{
+    const active=visits.filter(visible);
+    app.querySelector('[data-travel-count]').textContent=countText(active.length);
+    const groups=new Set(active.flatMap(v=>[v.group,v.geoGroup]));
+    app.querySelectorAll('[data-travel-country]').forEach(button=>{
+      button.hidden=!groups.has(button.dataset.travelCountry);
+    });
+  };
+  app.querySelector('[data-visited-count]').textContent=visits.length-plannedIds.size;
+  app.querySelector('[data-planned-count]').textContent=plannedIds.size;
   const colors = () => document.documentElement.dataset.scheme === 'dark'
-    ? {land:'#53605f', border:'#75817d', line:'#7b8881', visited:'#da9877', stroke:'#f0bc9d', selected:'#83aef0', selectedStroke:'#c7dcff'}
-    : {land:'#e9ece7', border:'#cbd3cd', line:'#c8d0c9', visited:'#edab89', stroke:'#bd7558', selected:'#5687cd', selectedStroke:'#315da0'};
+    ? {land:'#53605f', border:'#75817d', line:'#7b8881', visited:'#da9877', stroke:'#f0bc9d', planned:'#4fb9aa', plannedStroke:'#80e5ce', selected:'#83aef0', selectedStroke:'#c7dcff'}
+    : {land:'#e9ece7', border:'#cbd3cd', line:'#c8d0c9', visited:'#edab89', stroke:'#bd7558', planned:'#70cdb9', plannedStroke:'#12816e', selected:'#5687cd', selectedStroke:'#315da0'};
   const maps={};
   let mapViewRequested=false;
+  // Keep hidden destinations out of Leaflet's click and keyboard targets.
+  const registerPlanned=(item,group,layer)=>{
+    item.plannedLayers.push({group,layer});
+    if(!showPlanned)group.removeLayer(layer);
+  };
   // Bounds of the bundled country/region outlines; South Korea also includes Jeju.
   const countryViews={
     china:[[18.197701,73.675379],[53.4588,135.026311]],
@@ -70,11 +92,29 @@
     russia:[[41.151416,19.66064],[81.2504,190.10042]]
   };
   let selectedId=null;
+  const byId=new Map(visits.map(v=>[v.id,v]));
+  const areaVisits = props => byId.has(props.id) ? [byId.get(props.id)] : (props.visitIds || []).map(id=>byId.get(id)).filter(Boolean);
+  const areaStyle = (props,c) => {
+    const locations=areaVisits(props);
+    const selected=locations.some(v=>v.id===selectedId);
+    // Keep a shared area visited if any of its pins has photos, e.g. Aba.
+    const planned=locations.every(isPlanned);
+    return {
+      color:selected?c.selectedStroke:planned?c.plannedStroke:c.stroke,
+      fillColor:planned?c.planned:selected?c.selected:c.visited,
+      weight:selected?2:1.5,
+      fillOpacity:selected?.85:.65
+    };
+  };
   const refreshSelection = () => {
     const c=colors();
     Object.values(maps).forEach(item=>{
-      item.areas?.eachLayer(layer=>{const props=layer.feature.properties;const selected=props.id===selectedId || (Array.isArray(props.visitIds) && props.visitIds.includes(selectedId));layer.setStyle({color:selected?c.selectedStroke:c.stroke,fillColor:selected?c.selected:c.visited,weight:selected?2:1.5,fillOpacity:selected?.85:.65})});
-      item.markers.eachLayer(marker=>marker.getElement()?.classList.toggle('travel-pin--selected',marker.options.visitId===selectedId && selectedId!==null));
+      item.areas?.setStyle(feature=>areaStyle(feature.properties,c));
+      item.markers.eachLayer(marker=>{
+        const selected=marker.options.visitId===selectedId && selectedId!==null;
+        marker.getElement()?.classList.toggle('travel-pin--selected',selected);
+        marker.setZIndexOffset(selected?2000:plannedIds.has(marker.options.visitId)?1000:0);
+      });
     });
   };
   // Opening a 2400px original is a cold fetch, so the dialog used to paint the
@@ -154,7 +194,8 @@
     title.append(location);
     const dates=demo || hasTimeline?'':photoPeriodsText(visit);
     if(dates)title.append(make('span','travel-place-title__dates',text('照片记录：','Photo dates: ')+dates));
-    const count=make('span','travel-place-title__dates',photoCountText(photos.length));
+    const count=make('span','travel-place-title__dates',isPlanned(visit)?plannedLabel:photoCountText(photos.length));
+    if(isPlanned(visit))count.classList.add('travel-planned');
     count.dataset.travelPhotoCount='';count.setAttribute('aria-live','polite');count.setAttribute('aria-atomic','true');
     title.append(count);
     heading.append(title);
@@ -189,7 +230,12 @@
         const option=make('option','',`${group.label} (${total})`);option.value=key;albumSelect.append(option);
       });
     };
-    if(!photos.length)content.append(make('p','',text('这段旅程的照片还在整理中。','Photos from this journey are coming soon.')));
+    if(!photos.length){
+      const message=guideButton.hidden
+        ? text('这趟旅行还在计划中。','This trip is still in the planning stages.')
+        : text('出发前，先读读「地点介绍」。','Select “About” to explore this destination before the trip.');
+      content.append(make('p','',message));
+    }
     else {
       const grid=make('div','travel-photos');
       grid.id='travel-photo-grid';
@@ -260,15 +306,26 @@
     content.scrollTop=0;
   };
   const onSelect = visit => {showPlace(visit);if(window.matchMedia('(max-width: 850px)').matches)app.querySelector('.travel-panel').scrollIntoView({behavior:'smooth',block:'start'})};
-  const fit = scope => {const item=maps[scope];const pts=visits.map(v=>[Number(v.latitude),Number(v.longitude)]);const padding=window.matchMedia('(max-width: 850px)').matches ? .25 : .15;if(pts.length)item.map.fitBounds(L.latLngBounds(pts).pad(padding),{maxZoom:6});else item.map.setView([30,105],3)};
+  const fit = scope => {
+    const {map}=maps[scope];
+    const points=visits.filter(visible).map(v=>[Number(v.latitude),Number(v.longitude)]);
+    if(!points.length){map.setView([30,105],3);return;}
+    const bounds=L.latLngBounds(points);
+    const padding=window.matchMedia('(max-width: 850px)').matches ? .25 : .15;
+    map.stop().fitBounds(showPlanned?bounds:bounds.pad(padding),{
+      padding:showPlanned?[18,24]:[0,0],maxZoom:6,animate:false
+    });
+  };
+  const fijiCredit='<a href="https://data.humdata.org/dataset/cod-ab-fji" title="POPGIS, Fiji Islands Bureau of Statistics, PCRAFI · simplified district boundaries">Fiji: POPGIS / FIBOS / PCRAFI</a> (<a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY-IGO</a>)';
   ['combined'].forEach(scope=>{
-    const map=L.map(app.querySelector(`[data-map="${scope}"]`),{scrollWheelZoom:true,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:240,worldCopyJump:true,minZoom:1,maxZoom:12}).setView([30,105],3);
+    const map=L.map(app.querySelector(`[data-map="${scope}"]`),{scrollWheelZoom:true,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:240,worldCopyJump:true,minZoom:0,maxZoom:12}).setView([30,105],3);
     map.attributionControl.setPrefix('<a href="https://leafletjs.com/">Leaflet</a>');
     map.attributionControl.addAttribution('Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> &amp; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>');
-    const markers=L.layerGroup().addTo(map);maps[scope]={map,markers};
+    const markers=L.layerGroup().addTo(map);maps[scope]={map,markers,plannedLayers:[]};
     visits.forEach(v=>{
-      const icon=markerIcon();
-      L.marker([Number(v.latitude),Number(v.longitude)],{icon,title:nameOf(v),alt:nameOf(v),keyboard:true,visitId:v.id}).addTo(markers)
+      const icon=markerIcon(isPlanned(v)?'planned':'visited');
+      const pinLabel=isPlanned(v)?nameOf(v)+' · '+plannedLabel:nameOf(v);
+      const marker=L.marker([Number(v.latitude),Number(v.longitude)],{icon,title:pinLabel,alt:pinLabel,keyboard:true,visitId:v.id,zIndexOffset:isPlanned(v)?1000:0}).addTo(markers)
         .on('click',()=>onSelect(v))
         .on('keydown',event=>{
           const key=event.originalEvent.key;
@@ -277,10 +334,11 @@
           onSelect(v);
           (guideButton.hidden?reset:guideButton).focus({preventScroll:true});
         });
+      if(isPlanned(v))registerPlanned(maps[scope],markers,marker);
     });
   });
   app.querySelectorAll('[data-travel-country]').forEach(button=>button.addEventListener('click',()=>{
-    const bounds=countryViews[button.dataset.travelCountry];
+    const bounds=countryViews[button.dataset.travelCountry] || data.groups[button.dataset.travelCountry]?.bounds;
     if(bounds){
       mapViewRequested=true;
       maps.combined.map.flyToBounds(bounds,{padding:[16,16],maxZoom:12,duration:.75,animate:!window.matchMedia('(prefers-reduced-motion: reduce)').matches});
@@ -297,17 +355,41 @@
       if(!bounds || bounds[0]>-170 || bounds[2]<170 || bounds[1]<0)return feature;
       return {...feature,bbox:[19.66064,bounds[1],190.10042,bounds[3]],geometry:{...feature.geometry,coordinates:unwrap(feature.geometry.coordinates)}};
     })};
-    const byId=new Map(visits.map(v=>[v.id,v]));areas.features.sort((a,b)=>areaSize(b)-areaSize(a));
+    areas.features.sort((a,b)=>areaSize(b)-areaSize(a));
     Object.entries(maps).forEach(([scope,item])=>{
       const c=colors();
       item.base=L.geoJSON(displayWorld,{interactive:false,style:{color:c.border,weight:1,fillColor:c.land,fillOpacity:1}}).addTo(item.map);
       item.boundaries=L.geoJSON(lines,{interactive:false,style:{color:c.line,weight:.65,opacity:.8}}).addTo(item.map);
-      item.areas=L.geoJSON(areas,{filter:f=>byId.has(f.properties.id) || (Array.isArray(f.properties.visitIds) && f.properties.visitIds.some(id=>byId.has(id))),style:{color:c.stroke,weight:1.5,fillColor:c.visited,fillOpacity:.65},onEachFeature:(feature,layer)=>{const props=feature.properties;const visit=byId.get(props.id);layer.bindTooltip(visit?nameOf(visit):nameOf(props));layer.on('click',event=>{const candidates=visit?[visit]:props.visitIds.map(id=>byId.get(id)).filter(Boolean);const nearest=candidates.reduce((best,candidate)=>!best || item.map.distance(event.latlng,[Number(candidate.latitude),Number(candidate.longitude)]) < item.map.distance(event.latlng,[Number(best.latitude),Number(best.longitude)]) ? candidate : best,null);if(nearest)onSelect(nearest)})}}).addTo(item.map);
+      item.areas=L.geoJSON(areas,{
+        filter:feature=>areaVisits(feature.properties).length>0,
+        style:feature=>areaStyle(feature.properties,c),
+        onEachFeature:(feature,layer)=>{
+          const props=feature.properties;
+          const candidates=areaVisits(props);
+          const name=nameOf(props)||nameOf(byId.get(props.id));
+          layer.bindTooltip(()=>candidates.every(isPlanned) ? name+' · '+plannedLabel : name);
+          layer.on('click',event=>{
+            const distance=v=>item.map.distance(event.latlng,[Number(v.latitude),Number(v.longitude)]);
+            const nearest=candidates.filter(visible).reduce((best,v)=>distance(v)<distance(best)?v:best);
+            onSelect(nearest);
+          });
+        }
+      });
+      item.areas.getLayers().forEach(layer=>{
+        if(areaVisits(layer.feature.properties).every(isPlanned))registerPlanned(item,item.areas,layer);
+      });
+      item.areas.addTo(item.map);
     });
     refreshSelection();
   }).catch(()=>{app.querySelector('[data-travel-error]').hidden=false});
   new MutationObserver(()=>{const c=colors();Object.values(maps).forEach(item=>{item.base?.setStyle({color:c.border,fillColor:c.land});item.boundaries?.setStyle({color:c.line});});refreshSelection()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-scheme']});
-  const focusPlace = visit => {mapViewRequested=true;const map=maps.combined.map;map.setView([Number(visit.latitude),Number(visit.longitude)],Math.min(Math.max(map.getZoom(),5),8));showPlace(visit)};
+  const focusPlace = visit => {
+    mapViewRequested=true;
+    const map=maps.combined.map;
+    const zoom=isPlanned(visit)?9:Math.min(Math.max(map.getZoom(),5),8);
+    map.stop().setView([Number(visit.latitude),Number(visit.longitude)],zoom);
+    showPlace(visit);
+  };
   let demoMarker;
   const expandedGroups=new Set();
   const expandedCountries=new Set();
@@ -316,9 +398,9 @@
     if(demoMarker){maps.combined.markers.removeLayer(demoMarker);demoMarker=null}
     guideButton.hidden=true;
     reset.hidden=true;content.replaceChildren();content.append(make('h2','',text('每一段旅程','Every journey')));
-    content.append(make('p','',visits.length?text('展开国家和地区，选择一个地点查看照片。','Open a country or region and choose a place to view its photos.'):text('旅行记录还在慢慢整理。','My travel journal is still taking shape.')));
+    content.append(make('p','',visits.length?text('展开国家和地区，选择地点查看介绍与照片。','Choose a place to see its introduction and photos.'):text('旅行记录还在慢慢整理。','My travel journal is still taking shape.')));
     const countries=new Map();
-    visits.forEach(v=>{
+    visits.filter(visible).forEach(v=>{
       const groupId=v.group && data.groups?.[v.group] ? v.group : 'other';
       const countryId=v.geoGroup==='china' ? 'china' : groupId;
       if(!countries.has(countryId))countries.set(countryId,new Map());
@@ -339,7 +421,7 @@
     };
     const placeList=locations=>{
       const list=make('div','travel-group__places');
-      locations.forEach(v=>{const btn=make('button','travel-place');btn.type='button';const label=make('span');label.append(make('strong','',nameOf(v)));const meta=[regionOf(v),v.date,photoCountText(photosOf(v).length)].filter(Boolean).join(' · ');if(meta)label.append(make('small','',meta));btn.append(label,make('span','','↗'));btn.addEventListener('click',()=>focusPlace(v));list.append(btn)});
+      locations.forEach(v=>{const btn=make('button','travel-place');btn.type='button';const label=make('span');label.append(make('strong','',nameOf(v)));const meta=[regionOf(v),v.date,isPlanned(v)?plannedLabel:photoCountText(photosOf(v).length)].filter(Boolean).join(' · ');if(meta)label.append(make('small','',meta));btn.append(label,make('span','','↗'));btn.addEventListener('click',()=>focusPlace(v));list.append(btn)});
       return list;
     };
     countryOrder.forEach(countryId=>{
@@ -363,8 +445,25 @@
       }
       content.append(country);
     });
-    if(!visits.length && data.demo){const demo=make('button','travel-demo-button',text('✦ 查看示例地点','✦ Explore an example'));demo.type='button';demo.addEventListener('click',()=>{const v=data.demo;const icon=markerIcon(true);demoMarker=L.marker([Number(v.latitude),Number(v.longitude)],{icon,title:nameOf(v),alt:nameOf(v),visitId:v.id}).addTo(maps.combined.markers).on('click',()=>showPlace(v,true));requestAnimationFrame(()=>maps.combined.map.setView([Number(v.latitude),Number(v.longitude)],5));showPlace(v,true)});content.append(demo)}
+    if(!visits.length && data.demo){const demo=make('button','travel-demo-button',text('✦ 查看示例地点','✦ Explore an example'));demo.type='button';demo.addEventListener('click',()=>{const v=data.demo;const icon=markerIcon('demo');demoMarker=L.marker([Number(v.latitude),Number(v.longitude)],{icon,title:nameOf(v),alt:nameOf(v),visitId:v.id}).addTo(maps.combined.markers).on('click',()=>showPlace(v,true));requestAnimationFrame(()=>maps.combined.map.setView([Number(v.latitude),Number(v.longitude)],5));showPlace(v,true)});content.append(demo)}
   };
+  plannedSwitch.addEventListener('click',()=>{
+    showPlanned=!showPlanned;
+    plannedSwitch.setAttribute('aria-checked',String(showPlanned));
+    updateCounts();
+    Object.values(maps).forEach(item=>{
+      if(showPlanned)item.map.attributionControl.addAttribution(fijiCredit);
+      else item.map.attributionControl.removeAttribution(fijiCredit);
+      item.plannedLayers.forEach(({group,layer})=>{
+        if(showPlanned)group.addLayer(layer);
+        else group.removeLayer(layer);
+      });
+    });
+    if(!selectedId || (!showPlanned && plannedIds.has(selectedId)))showList();
+    else refreshSelection();
+    fit('combined');
+  });
+  updateCounts();
   reset.addEventListener('click',showList);
   lightbox.querySelector('[data-travel-close]').addEventListener('click',()=>lightbox.close());
   lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close()});
