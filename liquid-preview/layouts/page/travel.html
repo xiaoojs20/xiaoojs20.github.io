@@ -29,7 +29,7 @@
           {{ end }}
           {{ range $destinations }}
             {{ $name := cond $zh .nameZh .name }}
-            <button type="button" class="travel-map-flag" {{ if .bounds }}hidden{{ end }} data-travel-country="{{ .id }}" aria-controls="travel-map" aria-label="{{ cond $zh (printf "缩放到%s" $name) (printf "Zoom to %s" $name) }}" title="{{ $name }}"><span aria-hidden="true">{{ .flag }}</span></button>
+            <button type="button" class="travel-map-flag" {{ if .bounds }}hidden{{ end }} data-travel-country="{{ .id }}" aria-controls="travel-map" aria-label="{{ cond $zh (printf "缩放到%s" $name) (printf "Zoom to %s" $name) }}" title="{{ $name }}"><span aria-hidden="true">{{ if and $zh .flagZh }}{{ .flagZh }}{{ else }}{{ .flag }}{{ end }}</span></button>
           {{ end }}
         </div>
       </div><span data-travel-count></span></div>

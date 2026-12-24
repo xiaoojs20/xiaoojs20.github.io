@@ -56,6 +56,10 @@ groups:
     order: 13.5
     name: "Chongqing"
     nameZh: "重庆"
+  tibet:
+    order: 13.7
+    name: "Tibet"
+    nameZh: "西藏"
   yunnan:
     order: 14
     name: "Yunnan"
@@ -76,6 +80,10 @@ groups:
     order: 16
     name: "Shanghai"
     nameZh: "上海"
+  zhejiang:
+    order: 16.5
+    name: "Zhejiang"
+    nameZh: "浙江"
   fujian:
     order: 17
     name: "Fujian"
@@ -96,6 +104,13 @@ groups:
     order: 21
     name: "Macao"
     nameZh: "澳门"
+  taiwan:
+    order: 21.5
+    name: "Taiwan"
+    nameZh: "台湾"
+    flag: "TW"
+    flagZh: "台湾"
+    bounds: [[21.8, 119.9], [25.4, 122.1]]
   japan:
     order: 22
     name: "Japan"
@@ -180,6 +195,54 @@ groups:
     nameZh: "土耳其"
     flag: "🇹🇷"
     bounds: [[35.8, 25.6], [42.2, 44.9]]
+  sweden:
+    order: 37
+    name: "Sweden"
+    nameZh: "瑞典"
+    flag: "🇸🇪"
+    bounds: [[55.3, 10.9], [69.2, 24.3]]
+  denmark:
+    order: 38
+    name: "Denmark"
+    nameZh: "丹麦"
+    flag: "🇩🇰"
+    bounds: [[54.5, 8.05], [57.8, 15.25]]
+  north-korea:
+    order: 39
+    name: "North Korea"
+    nameZh: "朝鲜"
+    flag: "🇰🇵"
+    bounds: [[37.6, 124.1], [43.1, 130.8]]
+  indonesia:
+    order: 40
+    name: "Indonesia"
+    nameZh: "印度尼西亚"
+    flag: "🇮🇩"
+    bounds: [[-11.2, 94.8], [6.2, 141.1]]
+  vietnam:
+    order: 41
+    name: "Vietnam"
+    nameZh: "越南"
+    flag: "🇻🇳"
+    bounds: [[8.1, 102], [23.5, 109.6]]
+  thailand:
+    order: 42
+    name: "Thailand"
+    nameZh: "泰国"
+    flag: "🇹🇭"
+    bounds: [[5.6, 97.2], [20.5, 105.7]]
+  united-arab-emirates:
+    order: 43
+    name: "United Arab Emirates"
+    nameZh: "阿联酋"
+    flag: "🇦🇪"
+    bounds: [[22.6, 51.5], [26.2, 56.5]]
+  egypt:
+    order: 44
+    name: "Egypt"
+    nameZh: "埃及"
+    flag: "🇪🇬"
+    bounds: [[21.9, 24.6], [31.8, 37.2]]
 # 已到访与待出行地点。坐标为城市或地区的近似位置，空相册默认隐藏。
 visits:
   - id: beijing
@@ -7670,6 +7733,376 @@ visits:
     regionZh: "土耳其"
     latitude: 36.885
     longitude: 30.703
+    photos: []
+  - id: taipei
+    group: taiwan
+    geoGroup: china
+    name: "Taipei"
+    nameZh: "台北"
+    region: "Taiwan"
+    regionZh: "台湾"
+    latitude: 25.03752
+    longitude: 121.56368
+    photos: []
+  - id: new-taipei
+    group: taiwan
+    geoGroup: china
+    name: "New Taipei"
+    nameZh: "新北"
+    region: "Taiwan"
+    regionZh: "台湾"
+    latitude: 25.012
+    longitude: 121.46566
+    photos: []
+  - id: taichung
+    group: taiwan
+    geoGroup: china
+    name: "Taichung"
+    nameZh: "台中"
+    region: "Taiwan"
+    regionZh: "台湾"
+    latitude: 24.16316
+    longitude: 120.64783
+    photos: []
+  - id: tainan
+    group: taiwan
+    geoGroup: china
+    name: "Tainan"
+    nameZh: "台南"
+    region: "Taiwan"
+    regionZh: "台湾"
+    latitude: 22.99123
+    longitude: 120.18498
+    photos: []
+  - id: kaohsiung
+    group: taiwan
+    geoGroup: china
+    name: "Kaohsiung"
+    nameZh: "高雄"
+    region: "Taiwan"
+    regionZh: "台湾"
+    latitude: 22.62033
+    longitude: 120.31204
+    photos: []
+  - id: hualien
+    group: taiwan
+    geoGroup: china
+    name: "Hualien"
+    nameZh: "花莲"
+    region: "Taiwan"
+    regionZh: "台湾"
+    latitude: 23.98207
+    longitude: 121.60681
+    photos: []
+  - id: stockholm
+    group: sweden
+    geoGroup: international
+    name: "Stockholm"
+    nameZh: "斯德哥尔摩"
+    region: "Sweden"
+    regionZh: "瑞典"
+    latitude: 59.3251
+    longitude: 18.0711
+    photos: []
+  - id: gothenburg
+    group: sweden
+    geoGroup: international
+    name: "Gothenburg"
+    nameZh: "哥德堡"
+    region: "Sweden"
+    regionZh: "瑞典"
+    latitude: 57.7089
+    longitude: 11.9746
+    photos: []
+  - id: uppsala
+    group: sweden
+    geoGroup: international
+    name: "Uppsala"
+    nameZh: "乌普萨拉"
+    region: "Sweden"
+    regionZh: "瑞典"
+    latitude: 59.8586
+    longitude: 17.6389
+    photos: []
+  - id: kiruna
+    group: sweden
+    geoGroup: international
+    name: "Kiruna"
+    nameZh: "基律纳"
+    region: "Sweden"
+    regionZh: "瑞典"
+    latitude: 67.8495
+    longitude: 20.3037
+    photos: []
+  - id: copenhagen
+    group: denmark
+    geoGroup: international
+    name: "Copenhagen"
+    nameZh: "哥本哈根"
+    region: "Denmark"
+    regionZh: "丹麦"
+    latitude: 55.6761
+    longitude: 12.5683
+    photos: []
+  - id: aarhus
+    group: denmark
+    geoGroup: international
+    name: "Aarhus"
+    nameZh: "奥胡斯"
+    region: "Denmark"
+    regionZh: "丹麦"
+    latitude: 56.1572
+    longitude: 10.2107
+    photos: []
+  - id: odense
+    group: denmark
+    geoGroup: international
+    name: "Odense"
+    nameZh: "欧登塞"
+    region: "Denmark"
+    regionZh: "丹麦"
+    latitude: 55.396
+    longitude: 10.3883
+    photos: []
+  - id: billund
+    group: denmark
+    geoGroup: international
+    name: "Billund"
+    nameZh: "比隆"
+    region: "Denmark"
+    regionZh: "丹麦"
+    latitude: 55.7308
+    longitude: 9.1153
+    photos: []
+  - id: lhasa
+    group: tibet
+    geoGroup: china
+    name: "Lhasa"
+    nameZh: "拉萨"
+    region: "Tibet"
+    regionZh: "西藏"
+    latitude: 29.6542
+    longitude: 91.1173
+    photos: []
+  - id: nyingchi
+    group: tibet
+    geoGroup: china
+    name: "Nyingchi"
+    nameZh: "林芝"
+    region: "Tibet"
+    regionZh: "西藏"
+    latitude: 29.6489
+    longitude: 94.3615
+    photos: []
+  - id: shigatse
+    group: tibet
+    geoGroup: china
+    name: "Shigatse"
+    nameZh: "日喀则"
+    region: "Tibet"
+    regionZh: "西藏"
+    latitude: 29.2675
+    longitude: 88.8805
+    photos: []
+  - id: moscow
+    group: russia
+    geoGroup: international
+    name: "Moscow"
+    nameZh: "莫斯科"
+    region: "Russia"
+    regionZh: "俄罗斯"
+    latitude: 55.7539
+    longitude: 37.6208
+    photos: []
+  - id: saint-petersburg
+    group: russia
+    geoGroup: international
+    name: "Saint Petersburg"
+    nameZh: "圣彼得堡"
+    region: "Russia"
+    regionZh: "俄罗斯"
+    latitude: 59.939
+    longitude: 30.3158
+    photos: []
+  - id: pyongyang
+    group: north-korea
+    geoGroup: international
+    name: "Pyongyang"
+    nameZh: "平壤"
+    region: "North Korea"
+    regionZh: "朝鲜"
+    latitude: 39.01966
+    longitude: 125.75262
+    photos: []
+  - id: hangzhou
+    group: zhejiang
+    geoGroup: china
+    name: "Hangzhou"
+    nameZh: "杭州"
+    region: "Zhejiang"
+    regionZh: "浙江"
+    latitude: 30.2741
+    longitude: 120.1551
+    photos: []
+  - id: wuzhen
+    group: zhejiang
+    geoGroup: china
+    name: "Wuzhen"
+    nameZh: "乌镇"
+    region: "Zhejiang · Jiaxing · Tongxiang"
+    regionZh: "浙江 · 嘉兴 · 桐乡"
+    latitude: 30.744
+    longitude: 120.488
+    photos: []
+  - id: suzhou
+    group: jiangsu
+    geoGroup: china
+    name: "Suzhou"
+    nameZh: "苏州"
+    region: "Jiangsu"
+    regionZh: "江苏"
+    latitude: 31.2989
+    longitude: 120.5853
+    photos: []
+  - id: yangzhou
+    group: jiangsu
+    geoGroup: china
+    name: "Yangzhou"
+    nameZh: "扬州"
+    region: "Jiangsu"
+    regionZh: "江苏"
+    latitude: 32.3942
+    longitude: 119.4129
+    photos: []
+  - id: sanya
+    group: hainan
+    geoGroup: china
+    name: "Sanya"
+    nameZh: "三亚"
+    region: "Hainan"
+    regionZh: "海南"
+    latitude: 18.25347
+    longitude: 109.50344
+    photos: []
+  - id: bali
+    group: indonesia
+    geoGroup: international
+    name: "Bali"
+    nameZh: "巴厘岛"
+    region: "Indonesia"
+    regionZh: "印度尼西亚"
+    latitude: -8.4095
+    longitude: 115.1889
+    photos: []
+  - id: surabaya
+    group: indonesia
+    geoGroup: international
+    name: "Surabaya"
+    nameZh: "泗水"
+    region: "Indonesia"
+    regionZh: "印度尼西亚"
+    latitude: -7.24628
+    longitude: 112.73777
+    photos: []
+  - id: hanoi
+    group: vietnam
+    geoGroup: international
+    name: "Hanoi"
+    nameZh: "河内"
+    region: "Vietnam"
+    regionZh: "越南"
+    latitude: 21.02833
+    longitude: 105.85404
+    photos: []
+  - id: ho-chi-minh-city
+    group: vietnam
+    geoGroup: international
+    name: "Ho Chi Minh City"
+    nameZh: "胡志明市"
+    region: "Vietnam"
+    regionZh: "越南"
+    latitude: 10.77373
+    longitude: 106.7166
+    photos: []
+  - id: bangkok
+    group: thailand
+    geoGroup: international
+    name: "Bangkok"
+    nameZh: "曼谷"
+    region: "Thailand"
+    regionZh: "泰国"
+    latitude: 13.75249
+    longitude: 100.49351
+    photos: []
+  - id: chiang-mai
+    group: thailand
+    geoGroup: international
+    name: "Chiang Mai"
+    nameZh: "清迈"
+    region: "Thailand"
+    regionZh: "泰国"
+    latitude: 18.78828
+    longitude: 98.98588
+    photos: []
+  - id: pattaya
+    group: thailand
+    geoGroup: international
+    name: "Pattaya"
+    nameZh: "芭提雅"
+    region: "Thailand"
+    regionZh: "泰国"
+    latitude: 12.93669
+    longitude: 100.8865
+    photos: []
+  - id: kobe
+    group: japan
+    geoGroup: international
+    name: "Kobe"
+    nameZh: "神户"
+    region: "Japan · Hyogo"
+    regionZh: "日本 · 兵库县"
+    latitude: 34.69324
+    longitude: 135.19438
+    photos: []
+  - id: dubai
+    group: united-arab-emirates
+    geoGroup: international
+    name: "Dubai"
+    nameZh: "迪拜"
+    region: "United Arab Emirates"
+    regionZh: "阿联酋"
+    latitude: 25.2048
+    longitude: 55.2708
+    photos: []
+  - id: abu-dhabi
+    group: united-arab-emirates
+    geoGroup: international
+    name: "Abu Dhabi"
+    nameZh: "阿布扎比"
+    region: "United Arab Emirates"
+    regionZh: "阿联酋"
+    latitude: 24.45384
+    longitude: 54.37740
+    photos: []
+  - id: cairo
+    group: egypt
+    geoGroup: international
+    name: "Cairo"
+    nameZh: "开罗"
+    region: "Egypt"
+    regionZh: "埃及"
+    latitude: 30.04439
+    longitude: 31.23573
+    photos: []
+  - id: giza
+    group: egypt
+    geoGroup: international
+    name: "Giza"
+    nameZh: "吉萨"
+    region: "Egypt"
+    regionZh: "埃及"
+    latitude: 29.98708
+    longitude: 31.21181
     photos: []
 
 demo:

@@ -93,6 +93,7 @@
   };
   let selectedId=null;
   const byId=new Map(visits.map(v=>[v.id,v]));
+  const plannedBounds=new Map();
   const areaVisits = props => byId.has(props.id) ? [byId.get(props.id)] : (props.visitIds || []).map(id=>byId.get(id)).filter(Boolean);
   const areaStyle = (props,c) => {
     const locations=areaVisits(props);
@@ -316,7 +317,7 @@
       padding:showPlanned?[18,24]:[0,0],maxZoom:6,animate:false
     });
   };
-  const fijiCredit='<a href="https://data.humdata.org/dataset/cod-ab-fji" title="POPGIS, Fiji Islands Bureau of Statistics, PCRAFI · simplified district boundaries">Fiji: POPGIS / FIBOS / PCRAFI</a> (<a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY-IGO</a>)';
+  const districtCredits='<a href="https://data.humdata.org/dataset/cod-ab-fji" title="POPGIS, Fiji Islands Bureau of Statistics, PCRAFI · simplified district boundaries">Fiji: POPGIS / FIBOS / PCRAFI</a> · <a href="https://data.humdata.org/dataset/cod-ab-egy" title="Merged and simplified district boundaries for Giza">Egypt: CAPMAS / SALB</a> (<a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY-IGO</a>)';
   ['combined'].forEach(scope=>{
     const map=L.map(app.querySelector(`[data-map="${scope}"]`),{scrollWheelZoom:true,zoomSnap:0.25,zoomDelta:0.5,wheelPxPerZoomLevel:240,worldCopyJump:true,minZoom:0,maxZoom:12}).setView([30,105],3);
     map.attributionControl.setPrefix('<a href="https://leafletjs.com/">Leaflet</a>');
@@ -366,6 +367,14 @@
         onEachFeature:(feature,layer)=>{
           const props=feature.properties;
           const candidates=areaVisits(props);
+          // Frame the part containing the pin, so distant islands do not shrink the city.
+          const place=byId.get(props.id);
+          if(place && isPlanned(place)){
+            const rings=layer.getLatLngs();
+            const polygons=feature.geometry.type==='MultiPolygon'?rings:[rings];
+            const bounds=polygons.map(p=>L.latLngBounds(p[0])).find(b=>b.contains([place.latitude,place.longitude]));
+            if(bounds)plannedBounds.set(place.id,bounds);
+          }
           const name=nameOf(props)||nameOf(byId.get(props.id));
           layer.bindTooltip(()=>candidates.every(isPlanned) ? name+' · '+plannedLabel : name);
           layer.on('click',event=>{
@@ -386,8 +395,13 @@
   const focusPlace = visit => {
     mapViewRequested=true;
     const map=maps.combined.map;
-    const zoom=isPlanned(visit)?9:Math.min(Math.max(map.getZoom(),5),8);
-    map.stop().setView([Number(visit.latitude),Number(visit.longitude)],zoom);
+    const bounds=plannedBounds.get(visit.id);
+    map.stop();
+    if(bounds)map.fitBounds(bounds,{padding:[26,36],maxZoom:11,animate:false});
+    else {
+      const zoom=isPlanned(visit)?9:Math.min(Math.max(map.getZoom(),5),8);
+      map.setView([Number(visit.latitude),Number(visit.longitude)],zoom);
+    }
     showPlace(visit);
   };
   let demoMarker;
@@ -452,8 +466,8 @@
     plannedSwitch.setAttribute('aria-checked',String(showPlanned));
     updateCounts();
     Object.values(maps).forEach(item=>{
-      if(showPlanned)item.map.attributionControl.addAttribution(fijiCredit);
-      else item.map.attributionControl.removeAttribution(fijiCredit);
+      if(showPlanned)item.map.attributionControl.addAttribution(districtCredits);
+      else item.map.attributionControl.removeAttribution(districtCredits);
       item.plannedLayers.forEach(({group,layer})=>{
         if(showPlanned)group.addLayer(layer);
         else group.removeLayer(layer);

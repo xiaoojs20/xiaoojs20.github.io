@@ -10,6 +10,7 @@
 .travel-map-heading { display:flex; align-items:center; flex-wrap:wrap; gap:6px 12px; min-width:0; }
 .travel-map-flags { display:inline-flex; flex-wrap:wrap; align-items:center; gap:0; font-size:1.5rem; letter-spacing:0; line-height:1; white-space:nowrap; }
 .travel-map-flag { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:26px; height:28px; padding:0; border:0; border-radius:6px; background:transparent; font:inherit; line-height:1; cursor:pointer; }
+.travel-map-flag[data-travel-country="taiwan"] span { color:var(--accent-color); font-size:1.05rem; font-weight:750; line-height:1.4; }
 .travel-map-flag[hidden] { display:none; }
 .travel-map-flag:hover,.travel-map-flag:focus-visible { background:var(--card-background-selected); }
 .travel-map-flag:focus-visible { outline:2px solid var(--accent-color); outline-offset:1px; }
