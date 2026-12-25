@@ -13,70 +13,29 @@ license: false
 
 Intelligence and creativity used to be ways for children from poor families to move up in the world. They were also how small companies grew into big ones.
 
-When GPT-Ada came out, I began to wonder whether that was about to change. Could AI become so powerful that people born at the bottom of society have almost no chance of getting ahead?
-
-Of all the risks associated with AI, **the prospect of a society in which the class you are born into determines where you end up may have deeper and more lasting consequences than even mass unemployment.**
+When GPT-Ada came out, I began to worry that the class divisions AI might entrench could prove harder to reverse than mass unemployment.
 
 Two years ago, it was still plausible to think AI would mainly take over repetitive work, leaving higher-order abilities like creativity, invention and scientific research to us. Now OpenAI has demonstrated GPT-Ada's capabilities in [chip design, software engineering](https://openai.com/index/voyager/) and [game development](https://openai.com/index/next-generation-game-development/). In [two physics preprints](https://openai.com/index/gpt-ada-physics/), researchers describe how they used the model to make progress on problems physicists have pursued for decades.
 
-These early results fall well short of showing that AI can do all this work independently. Still, I think we need to take seriously a kind of society we rarely had reason to consider before.
+These results fall well short of showing that AI can do all this work independently. Still, one question seems worth asking now.
 
 **When money can buy and replicate intelligence on a vast scale, what can someone with no capital use to change the course of their life?**
 
 ## Intelligence gave people without money some bargaining power
 
-How did someone born into poverty ever manage to move up?
+Children from wealthy families have better schools, more connections and more room to fail. Even the same 24 hours mean different things to two children when one can spend the day studying and the other has to help support the family.
 
-Consider the resources available at birth to a child from a wealthy family and one from a poor family.
+Yet a billionaire couldn’t buy his children Einstein’s gift for physics. A company with 100,000 employees could still find itself outdone by a dozen people at a startup.
 
-| Resource | Child from a wealthy family | Child from a poor family |
-| --- | --- | --- |
-| Starting capital | Enormous advantage | Possibly next to none |
-| Connections | Enormous advantage | Relatively few |
-| Education | Considerable advantage | More limited |
-| Access to information | Considerable advantage | More limited |
-| Ability to absorb the cost of failure | High | Low |
-| Hours in a day | 24 | 24 |
-| Individual intelligence | Potentially exceptional | Also potentially exceptional |
-| Creativity | Wealth alone cannot determine it | Can be outstanding here, too |
-
-Of course, one child might spend those 24 hours studying while the other helps support the family. The environment in which children grow up also shapes their intellectual and creative development. Still, for all the advantages money could buy in education, talent and opportunity, it had an important limitation.
-
-**Money couldn't make unlimited copies of a brilliant mind, or guarantee access to the most creative ideas.**
-
-A billionaire couldn't simply pay to give his children Einstein's gift for physics.
-
-A company with 100,000 employees couldn't be sure it would out-innovate a startup founded by a dozen exceptionally gifted people.
-
-That left an opening. A child born into a rural family in China could use intelligence, hard work and the ability to learn to follow a path like this one.
-
-College entrance exam → leading university → high-paying career → first substantial savings → investment or entrepreneurship → upward mobility.
-
-It rests on an important economic premise.
+In China, a child from a rural family could earn a place at a top university through the entrance exam, land a well-paid job and save enough to invest or start a business. That path depended on one thing.
 
 **Even someone who starts with no capital can sell scarce intellectual skills for enough money to build up capital of their own.**
 
-AI is calling that premise into question.
-
 ## AI lets capital buy intelligence directly
 
-Buying intelligence used to involve a complicated process.
+To hire another outstanding engineer, a company had to find someone, persuade them to join, pay them well and accept that they might leave. If AI can do the job one day, adding another “engineer” might take little more than paying for extra computing power.
 
-Companies had to recruit, train, motivate and manage people. They had to live with internal friction and the risk of losing their best employees. And those employees had considerable bargaining power.
-
-If AI becomes powerful enough, the terms could change.
-
-| | Exceptional human talent | A hypothetical advanced AI |
-| --- | --- | --- |
-| Development time | 20 to 30 years or longer | Rapid deployment once trained |
-| Working hours | Limited | Can run continuously |
-| Replication | No direct way to copy a person | Many instances of a model |
-| Speed of expansion | Limited by talent supply | Limited mainly by computing power and energy |
-| Knowledge transfer | Learning and communication | Some skills transfer with deployment |
-| Who gets paid | Employees earn wages, bonuses and equity | Mainly asset owners and service providers |
-| Economic interests of its own | Yes | Assumed to have none, like today's AI |
-
-Suppose an AI outperforms the world's best scientists, engineers and designers. Here's what competition between an ordinary person and a wealthy one might look like. The numbers illustrate scale and make no prediction about the price of computing power.
+Suppose an AI researcher could do the work of a leading scientist. The numbers below illustrate the difference in scale. Future computing costs are anyone’s guess.
 
 | | Ordinary person | Wealthy person |
 | --- | --- | --- |
@@ -91,14 +50,12 @@ Of course, 100,000 AI researchers don't mean 100,000 times as much innovation. S
 
 What matters is this. **A poor person might be vastly more intelligent than a wealthy one. Yet the wealthy person might soon command far more total intellectual capacity simply by paying for it.**
 
-They can then use that capacity to create more wealth, buy more computing power and strengthen their advantage.
-
 <figure class="ev-figure">
-  <svg class="ev-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 515" width="500" style="max-width:100%;height:auto;display:block;margin:0 auto" role="img" aria-label="Capital pays for AI. Profits fund further investment, while new users and data inform the next round of experiments.">
+  <svg class="ev-svg" id="mobility-cycle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 515" width="500" style="max-width:100%;height:auto;display:block;margin:0 auto" role="img" aria-label="Capital pays for AI. Profits fund further investment, while new users and data inform the next round of experiments.">
   <style>
-  svg.ev-svg text{fill:currentColor;font:500 17px system-ui,sans-serif;text-anchor:middle}
-  svg.ev-svg rect{fill:var(--accent-color,currentColor);fill-opacity:.08;stroke:currentColor;stroke-opacity:.35}
-  svg.ev-svg .cycle{fill:none;stroke:var(--accent-color,currentColor);stroke-width:2;marker-end:url(#cycle-tip)}
+  svg.ev-svg#mobility-cycle text{fill:currentColor;font:500 17px system-ui,sans-serif;text-anchor:middle}
+  svg.ev-svg#mobility-cycle rect{fill:var(--accent-color,currentColor);fill-opacity:.08;stroke:currentColor;stroke-opacity:.35}
+  svg.ev-svg#mobility-cycle .cycle{fill:none;stroke:var(--accent-color,currentColor);stroke-width:2;marker-end:url(#cycle-tip)}
   </style>
   <defs><marker id="cycle-tip" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" style="fill:var(--accent-color,currentColor)"/></marker></defs>
   <rect x="60" y="10" width="380" height="52" rx="9"/><text x="250" y="42">Capital</text>
@@ -116,22 +73,7 @@ An entrepreneur who wanted to put a gifted young person's mind to work generally
 
 **The very act of buying intelligence gave some people who owned no capital a chance to accumulate it.** If a company can buy the same capability directly from a model provider, does any of that money still have to pass through the young person's hands?
 
-## An advantage people have relied on for two centuries may be disappearing
-
-Here's a very rough reading of history through the lens of scarce resources.
-
-| Era | Important scarce resources | Some routes up |
-| --- | --- | --- |
-| Agrarian | Land and political power | Imperial examinations, commerce, military distinction |
-| Industrial | Machinery, factories and capital | Skilled trades, engineering, business |
-| Information | Knowledge, intelligence, technology and capital | Higher education, technical innovation, entrepreneurship |
-| Advanced AI | Computing power, energy, capital, data and distribution | Still an open question |
-
-The Industrial Revolution allowed machines to replace a great deal of physical labor. There was still intellectual work that machines struggled to do. More schooling could qualify people for new occupations.
-
-Farmers could become factory workers. Their children could become engineers. The engineers' children could become scientists.
-
-For many people, earlier technological revolutions left one broadly useful piece of advice intact.
+As machines took over physical work, farmers could move into factories and factory workers’ children could go to college and become engineers. For two centuries, one piece of advice served many people well.
 
 **When technology replaces less skilled work, use education to move into more skilled work.**
 
@@ -139,54 +81,63 @@ What if this time AI excels at mathematics, programming, scientific research, la
 
 Where should people move next?
 
-This is where I part company with some of the more optimistic accounts of technological change. Earlier advances created new jobs. That alone gives us no logical guarantee that the next advance will create enough new jobs in which humans have a comparative advantage.
-
-Even if entirely new occupations emerge, AI may learn them quickly.
+That’s where I part company with some technology optimists. Past advances created jobs, and the next one may too. But AI might learn those new occupations quickly. How many will still pay people a premium for years of training?
 
 ## The most dangerous possibility is losing the means to build your first capital
 
-For most ordinary families, the hardest part is going from zero to the first meaningful sum of money.
-
-Consider two fictional people.
-
-- A starts with no assets and an exceptional ability to learn.
-- B has average abilities and inherits 10 million yuan from a wealthy family.
-
-Assume both earn a fixed annual return of 5% on their assets and deposit each year's savings at year-end. Ignore taxes, inflation and investment volatility for this thought experiment.
+Imagine two people. A is a gifted student from an ordinary family who starts with nothing. B has average abilities, inherits 10 million yuan and makes no further contributions. Both earn a fixed 5% a year, with savings deposited at year-end. We’ll ignore taxes, inflation and market fluctuations.
 
 ### Intellectual skills remain scarce
 
-A works hard, lands a well-paid technical job and saves 400,000 yuan a year. B makes no further contributions.
-
-| Year | A's assets | B's assets |
-| --- | ---: | ---: |
-| Start | ¥0 | ¥10.00m |
-| 10 | ¥5.03m | ¥16.29m |
-| 20 | ¥13.23m | ¥26.53m |
-| 30 | ¥26.58m | ¥43.22m |
-
-A still hasn't overtaken B, but has moved a considerable distance up the economic ladder and can give the next generation a tremendous head start.
+A lands a well-paid technical job and saves 400,000 yuan a year. After 30 years, A has 26.58 million yuan, **61.5%** of B’s wealth. A still trails B, but can give the next generation a very different start.
 
 ### AI sharply reduces the rewards for intellectual work
 
-Now suppose A can save only 50,000 yuan a year. Everything else stays the same.
+Change just one assumption. A can now save only 50,000 yuan a year. After 30 years B still has 43.22 million yuan, while A has just 3.32 million, **7.7%** of B’s wealth.
 
-| Year | A's assets | B's assets |
-| --- | ---: | ---: |
-| Start | ¥0 | ¥10.00m |
-| 10 | ¥0.63m | ¥16.29m |
-| 20 | ¥1.65m | ¥26.53m |
-| 30 | ¥3.32m | ¥43.22m |
+<figure class="ev-figure">
+  <svg class="ev-svg" id="mobility-wealth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 380" width="540" style="max-width:100%;height:auto;display:block;margin:0 auto" role="img" aria-labelledby="mobility-wealth-title" aria-describedby="mobility-wealth-desc">
+  <title id="mobility-wealth-title">Three paths to wealth at the same rate of return</title>
+  <desc id="mobility-wealth-desc">At years 10, 20 and 30, in millions of yuan, B’s inheritance of 10 grows to 16.29, 26.53 and 43.22. Starting from zero, A reaches 5.03, 13.23 and 26.58 saving 400,000 a year, or 0.63, 1.65 and 3.32 saving 50,000.</desc>
+  <style>
+  svg.ev-svg#mobility-wealth text{fill:currentColor;font:500 20px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+  svg.ev-svg#mobility-wealth{--gain:color-mix(in srgb,#009d94 74%,currentColor);--low:color-mix(in srgb,#db7a2b 76%,currentColor)}
+  svg.ev-svg#mobility-wealth .series{font-size:18px}
+  svg.ev-svg#mobility-wealth .amount{font-size:24px;font-weight:700}
+  </style>
+  <text x="4" y="24">Assets (million yuan)</text>
+  <path d="M65 336H395" stroke="currentColor" opacity="0.35"/><text x="56" y="343" text-anchor="end">0</text>
+  <path d="M65 272H395" stroke="currentColor" opacity="0.14"/><text x="56" y="279" text-anchor="end">10</text>
+  <path d="M65 208H395" stroke="currentColor" opacity="0.14"/><text x="56" y="215" text-anchor="end">20</text>
+  <path d="M65 144H395" stroke="currentColor" opacity="0.14"/><text x="56" y="151" text-anchor="end">30</text>
+  <path d="M65 80H395" stroke="currentColor" opacity="0.14"/><text x="56" y="87" text-anchor="end">40</text>
+  <text x="65" y="367" text-anchor="middle">0 yr</text>
+  <text x="175" y="367" text-anchor="middle">10 yr</text>
+  <text x="285" y="367" text-anchor="middle">20 yr</text>
+  <text x="395" y="367" text-anchor="middle">30 yr</text>
+  <polyline fill="none" style="stroke:currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 6" points="65,272.00 76,268.80 87,265.44 98,261.91 109,258.21 120,254.32 131,250.23 142,245.95 153,241.44 164,236.71 175,231.75 186,226.54 197,221.07 208,215.32 219,209.28 230,202.95 241,196.30 252,189.31 263,181.98 274,174.28 285,166.19 296,157.70 307,148.78 318,139.42 329,129.59 340,119.27 351,108.44 362,97.06 373,85.11 384,72.57 395,59.40"/>
+  <circle cx="175" cy="231.75" r="5" style="fill:currentColor"/>
+  <circle cx="285" cy="166.19" r="5" style="fill:currentColor"/>
+  <circle cx="395" cy="59.40" r="5" style="fill:currentColor"/>
+  <text x="409" y="52" class="series">B · ¥0/yr</text><text x="409" y="80" class="amount">43.22</text>
+  <polyline fill="none" style="stroke:var(--gain)" stroke-width="4" stroke-linecap="round"  points="65,336.00 76,333.44 87,330.75 98,327.93 109,324.97 120,321.85 131,318.59 142,315.16 153,311.55 164,307.77 175,303.80 186,299.63 197,295.25 208,290.65 219,285.83 230,280.76 241,275.44 252,269.85 263,263.98 274,257.82 285,251.35 296,244.56 307,237.43 318,229.94 329,222.07 340,213.82 351,205.15 362,196.05 373,186.49 384,176.45 395,165.92"/>
+  <circle cx="175" cy="303.80" r="5" style="fill:var(--gain)"/>
+  <circle cx="285" cy="251.35" r="5" style="fill:var(--gain)"/>
+  <circle cx="395" cy="165.92" r="5" style="fill:var(--gain)"/>
+  <text x="409" y="159" class="series">A · ¥400k/yr</text><text x="409" y="187" class="amount">26.58</text>
+  <polyline fill="none" style="stroke:var(--low)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 6" points="65,336.00 76,335.68 87,335.34 98,334.99 109,334.62 120,334.23 131,333.82 142,333.39 153,332.94 164,332.47 175,331.98 186,331.45 197,330.91 208,330.33 219,329.73 230,329.09 241,328.43 252,327.73 263,327.00 274,326.23 285,325.42 296,324.57 307,323.68 318,322.74 329,321.76 340,320.73 351,319.64 362,318.51 373,317.31 384,316.06 395,314.74"/>
+  <circle cx="175" cy="331.98" r="5" style="fill:var(--low)"/>
+  <circle cx="285" cy="325.42" r="5" style="fill:var(--low)"/>
+  <circle cx="395" cy="314.74" r="5" style="fill:var(--low)"/>
+  <text x="409" y="308" class="series">A · ¥50k/yr</text><text x="409" y="336" class="amount">3.32</text>
+  </svg>
+</figure>
 
-A can be just as intelligent, disciplined and hardworking, earn exactly the same investment returns as B, and still face a vast wealth gap after three decades.
-
-The ratio is revealing. After 30 years, A has accumulated 61.5% of B's wealth in the first scenario and just 7.7% in the second.
+In both scenarios, A does just as well as B as an investor. What changes A’s prospects is how much of each paycheck is left to invest after living expenses.
 
 The gap might widen further if AI raises the marginal return on capital while weakening workers' bargaining power. Competition and abundant capital could also drive returns down. That part is uncertain.
 
-The example tells us nothing about how far wages will fall. It illustrates something more basic. **Most people acquire their first ownership stake in capital through income from work.**
-
-If that route becomes substantially weaker, the stock market can be open to everyone and many people will still have too little principal to participate meaningfully in the growth of wealth.
+This exercise can’t tell us how far wages might fall. My point is that **most people earn their first investment capital through work.** The stock market can be open to everyone and still be out of reach for someone with nothing left to invest.
 
 ## Some early warning signs
 
@@ -203,8 +154,6 @@ In the August 2026 revision of [*Canaries in the Coal Mine*](https://digitalecon
 
 The 19% measures a gap relative to a comparison trend. It doesn't mean AI caused employers to lay off 19% of young workers. The authors also point out that some trends predated widespread use of generative AI, and they found no evidence of widespread displacement across the economy.
 
-This matters for social mobility because entry-level jobs help train the next generation of senior professionals.
-
 **If companies need only a few senior engineers directing a large number of AI systems, where does a new graduate from an ordinary family get the experience it takes to become a senior engineer?**
 
 ### Similar signs in China
@@ -215,96 +164,43 @@ Occupations with high exposure to large language models included relatively well
 
 Another [study in the *Journal of Shanghai University of Finance and Economics*](https://qks.sufe.edu.cn/J/j00003/Article/Full/A0q1Upsb7H-8Z7I-n4ce-FutC-yuaG7oZhZBuh) found that the impact of generative AI was more pronounced in vacancies requiring no prior experience.
 
-We could end up demanding that young people earn good degrees, achieve excellent grades and acquire extensive experience while offering fewer opportunities to gain that experience through paid work.
-
 One person can afford another degree or a year working on a product that earns nothing yet. Another has until next month's rent is due to take whatever work is available. When they apply for the same job a few years later, their résumés show a real, measurable difference in experience.
 
 ### Who gets access to the frontier?
-
-The way GPT-Ada was introduced is itself an interesting signal.
 
 On December 21, OpenAI announced [Voyager](https://openai.com/index/voyager/), initially opening access to a small group of companies and research institutions. Some collaborations may develop capabilities unique to a particular partnership. OpenAI also says it plans to bring many of these capabilities to more broadly available models.
 
 That alone doesn't establish that a technology monopoly will emerge. But suppose the models available to ordinary people consistently lag those available to leading firms by six months or a year. If the most advanced models help develop the next generation, that time advantage could keep turning into an economic advantage.
 
-When technology is moving this fast, six months can matter a great deal.
+## Easier to start, easier to copy
 
-## For small companies, two forces pull in opposite directions
+One person working with AI may soon be able to build a product that once required a product manager, a designer, engineers and testers. That matters enormously to someone with little money to spare.
 
-### Starting a business gets much cheaper
-
-Starting a company once meant hiring a product manager, front-end and back-end engineers, a machine learning engineer, a UI designer, a tester and marketing staff.
-
-In the future, one capable person working with AI may be able to do much of this alone. That's a substantial advantage for anyone starting without much money.
-
-There's already some experimental evidence for this possibility. In a [field experiment on an e-commerce platform](https://www.econstor.eu/bitstream/10419/333747/1/cesifo1_wp12201.pdf), using generative AI to refine search queries significantly improved sales and conversion rates for small sellers. The corresponding changes for large sellers were smaller and statistically insignificant.
-
-AI may help small businesses make up for shortages of talent and expertise.
-
-### Large companies can copy innovations faster
-
-Startups have traditionally challenged large companies in several ways.
-
-- They make decisions quickly, try new technical approaches and can assemble small teams with an exceptional concentration of talent.
-- Large firms face internal friction and have existing businesses to protect.
-- Even after spotting an opportunity, a large firm can take a long time to organize a development effort.
+In a [field experiment on an e-commerce platform](https://www.econstor.eu/bitstream/10419/333747/1/cesifo1_wp12201.pdf), using generative AI to refine search queries significantly improved sales and conversion rates for small sellers. The corresponding changes for large sellers were smaller and statistically insignificant.
 
 Suppose you spend a month working with AI and launch a successful product. A large company spots it, uses a more powerful AI to reproduce similar features in a few days, and promotes them using its billion existing users, payment infrastructure, brand and distribution channels.
-
-Your advantage in product development can disappear very quickly.
 
 Large companies will still have organizational problems, conflicting incentives and a reluctance to cannibalize their own businesses. AI may do little to solve those problems.
 
 My expectation is that **the cost of going from zero to one could fall dramatically while the competition to get from one to a hundred gets fiercer.**
 
-| Stage | Possible impact of AI |
-| --- | --- |
-| Learning technical skills | Much easier |
-| Putting an idea into practice | Much easier |
-| Building a prototype | Much easier |
-| Starting a small company | Easier |
-| Winning users' attention | Possibly harder |
-| Establishing a lasting competitive advantage | Possibly harder |
-| Preventing imitation by incumbents | Harder |
-| Growing into an industry leader | Uncertain, possibly harder in some industries |
-
 We could see more solo businesses making millions of yuan a year even as a handful of giants account for a growing share of global corporate value.
 
-The two trends are entirely compatible.
-
-## Why I still think people born into poverty will have ways to get ahead
-
-The pessimistic scenario rests on several assumptions that could turn out to be wrong.
+## Where could new opportunities come from?
 
 ### Intelligence could become extraordinarily cheap
 
-Suppose the best AI costs just 100 yuan a month and a wealthy person has access to essentially the same model as everyone else.
-
-A child in a remote village could have a world-class private tutor, help with math and programming at any hour, an expert research assistant, professional business and product analysis, and access to information around the world with almost no language barrier.
-
-In the past, even millions of yuan might not have bought all that. If AI capabilities grow faster than prices rise, we could see one of the largest expansions of access to quality education in human history.
+Suppose 100 yuan a month buys access to the same leading AI a billionaire uses. A child in a remote village could have an excellent tutor on call to explain math, teach programming or work through a foreign text line by line. Even a family that could afford lessons might once have struggled to find such a teacher nearby.
 
 A [study published in *The Quarterly Journal of Economics*](https://academic.oup.com/qje/article/140/2/889/7990658) followed 5,172 customer support agents. With AI, they resolved 15% more issues per hour on average. Less experienced and less skilled employees made particularly large gains.
 
-AI can clearly narrow gaps in performance on some tasks. Here's the paradox.
+In light of the hiring studies, one detail strikes me as easy to miss. **All 5,172 people already had jobs.**
 
-**AI could narrow the gap in what people can do while widening the gap in what they own.**
-
-Acquiring a skill and capturing the economic gains from that skill are two different things.
-
-Think back to the employment research. There's an easy-to-miss condition for inclusion in the customer support study. All 5,172 people already had jobs.
+AI could help new hires catch up faster even as companies hire fewer beginners. Learning a skill and getting paid to use it are two different things. **AI could narrow the gap in what people can do while widening the gap in what they own.**
 
 ### Technical capability explains only part of what people want
 
-Even if AI produces more beautiful photographs, people may still want to follow a real photographer's travels.
-
-Even if AI writes extraordinary essays, readers may still want to know what a particular person has lived through and why they think the way they do.
-
-Even if AI delivers impeccable business analysis, people may still prefer to work with someone they trust.
-
-Personal relationships, hard-earned trust, reputation, influence, firsthand understanding of customers, control of particular resources, the ability to take responsibility and reconcile competing interests, and experiences unique to a person's life may all remain scarce.
-
-AI could erode some of those advantages too. But they depend on much more than raw intelligence.
+AI might make a more beautiful landscape, and I’d still want to read a particular photographer’s travel diary. Who did they meet? What made them stop at that spot? In business, even with an excellent analysis in hand, I still care whether I can trust my partners and who will take responsibility if things go wrong.
 
 ### Technological advances can keep creating markets
 
@@ -316,102 +212,65 @@ In the first case, the industry could expand and create new jobs. In the second,
 
 ### Institutions can change how wealth is distributed
 
-This is the most important point.
-
 Technology shapes how much wealth society can produce. Technology alone cannot decide who gets to own it.
 
-Possible arrangements include the following.
+Universal access to basic computing resources could make starting a company cheaper. Employee ownership and dividends from public investment funds could spread profits more widely. Antitrust rules and data portability could give new firms a better chance. Which policies we adopt and how well they work are choices society has a hand in.
 
-- Basic computing power and AI services available to everyone.
-- Wider employee ownership.
-- Public investment funds that own shares in AI companies and pay dividends to citizens.
-- Redistribution of income from capital.
-- Universal basic income.
-- Antitrust rules and data portability.
-- Affordable infrastructure for people starting businesses.
+## A prosperous society with little mobility
 
-Whether any of these policies emerge and how well they work depend on political, economic and social choices. Technology leaves more than one possible outcome.
+Imagine working a few hours a day and enjoying the education, health care and travel that only wealthy people can afford today. Yet however hard you work, you and your children have little chance of owning a stake in the companies providing those services or influencing their decisions.
 
-## What worries me most is a prosperous society with little mobility
-
-Two concepts often get muddled in discussions about AI.
-
-- **Absolute living standards** describe the goods and services a person can afford.
-- **Relative social position** concerns how a person's resources, wealth and power compare with those of other people.
-
-Imagine ordinary people working just a few hours a day and enjoying the health care, education, entertainment, travel and personal services that only wealthy people can afford today. Yet they might never own the key productive assets and have little chance of joining the group that decides how society's resources are allocated.
-
-| Dimension | An ordinary person today | One possible future |
-| --- | --- | --- |
-| Material standard of living | Modest | Very high |
-| Educational resources | Limited | Abundant |
-| Health care | Can be a financial burden | Greatly improved |
-| Working hours | Long | Short |
-| Share of capital ownership | Small | Smaller |
-| Bargaining power at work | Limited | Weaker |
-| Chances of moving up | Some | Greatly reduced |
-| Influence over society | Limited | Could decline further |
-
-Even a basic income that gave everyone enough to live on might leave this problem unresolved.
-
-A person could live far better than before and find it much harder to change their position in society through their own efforts.
+Even if a basic income gave everyone enough to live on, you could live much better than your parents and still find it harder to move up relative to your peers.
 
 **Eliminating poverty and making it possible to move freely between social classes are two distinct goals.**
 
 I suspect the first may be considerably easier to achieve through technology.
 
-## Which kind of society will emerge?
+I think much depends on two questions. Who can use the most advanced AI? Who owns the computing infrastructure, platforms and shares in the businesses behind it?
 
-I think much depends on two variables. How widely available is advanced AI? How widely distributed is ownership of the assets that make it productive?
+<figure class="ev-figure">
+  <svg class="ev-svg" id="mobility-access" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 284" width="540" style="max-width:100%;height:auto;display:block;margin:0 auto" role="img" aria-labelledby="mobility-access-title" aria-describedby="mobility-access-desc">
+  <title id="mobility-access-title">Four ways AI access and ownership could combine</title>
+  <desc id="mobility-access-desc">With broad ownership, open access can spread gains, while restricted access favors early users. With concentrated ownership, profits can go to a few even if everyone has AI. Restricted access could compound that advantage.</desc>
+  <style>
+  svg.ev-svg#mobility-access text{fill:currentColor;font:500 20px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+  svg.ev-svg#mobility-access .head{font-weight:650}
+  svg.ev-svg#mobility-access rect{fill:var(--accent-color,currentColor);fill-opacity:.06}
+  svg.ev-svg#mobility-access .likely{fill:#009d94;fill-opacity:.15;stroke:#009d94;stroke-width:2}
+  svg.ev-svg#mobility-access .risk{fill:#db7a2b;fill-opacity:.14;stroke:#db7a2b;stroke-width:2;stroke-dasharray:6 4}
+  </style>
+  <g text-anchor="middle">
+  <text x="213" y="29" class="head">Broad ownership</text>
+  <text x="430" y="29" class="head">Few owners</text>
+  <text x="51" y="95" class="head">AI open</text><text x="51" y="121" class="head">to all</text>
+  <text x="51" y="215" class="head">AI access</text><text x="51" y="241" class="head">limited</text>
+  <rect x="109" y="47" width="208" height="110" rx="10" class="plain"/>
+  <text x="213" y="96">Small firms thrive</text><text x="213" y="123">More share in gains</text>
+  <rect x="326" y="47" width="208" height="110" rx="10" class="likely"/>
+  <text x="430" y="96">AI for everyone</text><text x="430" y="123">Profits for a few</text>
+  <rect x="109" y="167" width="208" height="110" rx="10" class="plain"/>
+  <text x="213" y="216">Early users lead</text><text x="213" y="243">Others fall behind</text>
+  <rect x="326" y="167" width="208" height="110" rx="10" class="risk"/>
+  <text x="430" y="216">Wealth and tech</text><text x="430" y="243">reinforce each other</text>
+  </g>
+  </svg>
+</figure>
 
-| | Broadly distributed ownership | Highly concentrated ownership |
-| --- | --- | --- |
-| **Advanced AI widely available** | Productivity rises broadly, small firms thrive and wealth is relatively widely shared | Everyone gains powerful capabilities, while platforms and asset owners capture most profits |
-| **Advanced AI restricted** | Some groups hold a technical advantage and mobility faces barriers | Technology and wealth reinforce one another, entrenching class divisions |
-
-I worry most about the bottom right. But I think the top right is more likely to persist.
-
-Most people could have access to powerful AI and enjoy steadily improving living standards while computing infrastructure, energy resources, platforms, equity in leading firms, distribution channels and scarce land remain concentrated in a few hands.
+The bottom right worries me most. A small group gets the best AI first and can use the profits to fund the next round of research. I think the top right is more likely to last. Almost everyone gets powerful AI, while a few owners control the computing infrastructure, energy, platforms and distribution channels.
 
 People could still start companies, invent things, make money and move up. **Building wealth solely by selling intellectual labor could become much harder.**
 
 ## What can ordinary people do over the next five years?
 
-If the rewards for intellectual work change dramatically over the coming decade, the next five years could be particularly important. For anyone who depends mainly on earnings from work, four things are worth considering early.
+For those of us who depend mostly on a paycheck, I think four things are worth doing over the next five years.
 
-### Build up capital while scarce skills still command a premium
+**Save while your skills still command a premium.** At 200,000 yuan a year, you’d have a million in five years even before investment returns. That buys time to choose your next job after a layoff. Like the graduate who could afford a year without worrying about rent, you might be able to give an idea of your own a try.
 
-Even without investment returns, differences in annual savings add up over five or ten years.
-
-| Annual net savings | After 5 years | After 10 years |
-| --- | ---: | ---: |
-| ¥200,000 | ¥1m | ¥2m |
-| ¥300,000 | ¥1.5m | ¥3m |
-| ¥400,000 | ¥2m | ¥4m |
-| ¥500,000 | ¥2.5m | ¥5m |
-
-Beyond investment returns, savings buy time to regroup after losing a job, start a business, absorb several failures, acquire better tools and choose which work to accept.
-
-In a highly uncertain future, that freedom of choice may be especially valuable.
-
-### Acquire a stake in productive assets early
-
-Discussions of financial independence often begin with a calculation of how much wealth it takes to cover living expenses from investment returns. AI raises a more basic question. In what capacity will ordinary people share in the gains from technological progress?
+**Build a stake in something that can keep earning income.** That might be equity in a company, software you own, a brand, original work or intellectual property you have the right to use independently.
 
 If companies use AI to cut labor costs sharply, some of the gains may reach shareholders. Buying technology stocks offers no guarantee of excess returns. Competition, valuations, regulation and changes in the direction of technology can all keep the social value of AI from turning into investment returns for today's shareholders.
 
-Beyond financial assets, people can also build other lasting sources of income.
-
-- Software products they own.
-- An audience or customer base of their own.
-- Their own brand and original content.
-- An ownership stake in a business.
-- Data and intellectual property they have independent legal rights to use.
-- Long-standing business relationships.
-
-### Use AI to try creating something of your own
-
-Bringing a product from idea to market might once have required hiring a small team. One person with AI now has a chance to do much of that work independently. For someone curious about starting a business, here is one possible progression.
+**Use AI to build something people will pay for.** Here are a few milestones I’d work toward.
 
 | Stage | Goal |
 | --- | --- |
@@ -424,22 +283,7 @@ Bringing a product from idea to market might once have required hiring a small t
 
 The process forces you to learn things that are hard to learn systematically in school or in a specialized technical role, including discovering demand, finding customers, selling, setting prices, exercising commercial judgment and organizing resources.
 
-### Gradually reduce dependence on a single technical skill
-
-Specialist skills remain worth learning. But if the time it takes for a rare skill to become commonplace keeps shrinking, it makes sense to widen your focus.
-
-| Capability | Question to ask |
-| --- | --- |
-| Professional expertise | Can I solve a real business problem? |
-| AI engineering | Can I do work that used to require a team? |
-| Commercial judgment | Who will pay to solve this problem? |
-| Product development | Why would people keep using it? |
-| Distribution | How can more people discover the product? |
-| Relationships | How can I find collaborators, information and resources? |
-| Capital allocation | How can accumulated wealth keep working for me? |
-| Ownership | How much of the long-term value I create will I ultimately own? |
-
-The last question deserves particular attention.
+**Look beyond a single technical skill.** Alongside learning how to build something, work out who would pay for it, how to reach them and why they’d keep using it. Then ask yourself, **how much of the lasting value I create will I own?**
 
 An engineer who creates substantial commercial value for a platform may earn a salary, a bonus and perhaps equity. The company still owns the platform's data, customer relationships, distribution channels, technology and most of the residual gains.
 
@@ -451,32 +295,14 @@ Back to the original question. Could extraordinarily capable AI make it harder f
 
 **Yes. I think the risk is substantial.**
 
-Here's my personal assessment of some possible developments.
-
-| Possible change | My assessment |
-| --- | --- |
-| The cost of access to high-quality knowledge falls sharply | Extremely likely |
-| Ordinary people's absolute productive capacity rises sharply | Extremely likely |
-| Many traditional intellectual skills lose their wage premium | Very likely |
-| The technical barrier to starting a business falls | Very likely |
-| Entry-level white-collar jobs decline | Very likely |
-| Ownership of capital becomes more important | Very likely |
-| Wealth becomes more concentrated | Fairly likely |
-| Formal education becomes a less effective route to upward mobility | Fairly likely |
-| Ordinary people lose almost all chance of moving up | Possible, far from inevitable |
+I’m almost certain that good information will get cheaper and that people will be able to do more on their own. I also think many intellectual skills are likely to command a smaller premium and entry-level office jobs may become scarcer. I’m less sure how far wealth will concentrate or how much ground education will lose as a route to mobility.
 
 I still believe many people from ordinary families will use AI to become successful entrepreneurs and build substantial fortunes.
 
 But a few successful one-person companies and a few young, self-made billionaires tell us very little about mobility across society. What matters is whether children from ordinary families become more or less likely to reach the top 10% or the top 1% through their own efforts.
 
-I'll close with a thought that may sound harsh.
-
 **In the past, owners of capital had to find sufficiently intelligent people to keep growing their wealth. In the future, they may increasingly be able to buy, replicate and direct intelligence, reducing their dependence on individual workers.**
 
-This could be one of the most profound changes AI brings to the relationship between labor and capital.
-
-For young people from ordinary families, an important task in the coming years may be to use the returns on intelligence, education and professional skills while they are still substantial to build capital, products, customer relationships, reputations and networks. That would let them earn income from work and also share in the gains from technological progress as owners of productive assets.
-
-For society as a whole, though, that advice takes us straight back to the opening question.
+So my advice to a young person from an ordinary family would be to save while their skills still pay well, build a product and gradually earn customers and a reputation. The more I think about that advice, the more it brings me back to the question I started with.
 
 **If someone who starts with no capital must own capital to share in the gains from technological progress, how many opportunities will they have left to earn that first stake?**
