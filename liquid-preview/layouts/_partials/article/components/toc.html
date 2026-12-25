@@ -7,4 +7,7 @@
 {{- end -}}
 {{- $toc = replace $toc "<nav id=\"TableOfContents\">" "" -}}
 {{- $toc = replace $toc "</nav>" "" -}}
+{{- if .Params.unnumberedToc -}}
+    {{- $toc = replace (replace $toc "<ol>" "<ul>") "</ol>" "</ul>" -}}
+{{- end -}}
 {{- return $toc -}}

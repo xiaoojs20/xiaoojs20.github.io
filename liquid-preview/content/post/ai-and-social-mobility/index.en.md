@@ -1,10 +1,11 @@
 ---
-title: "When Intelligence Can Be Bought in Bulk, How Does a Kid from a Poor Family Get Ahead?"
+title: "Class Entrenchment After GPT-Ada"
 description: "Intelligence and creativity have allowed people to move up and small firms to become large ones. When money buys intelligence at scale, who can still earn their first capital through work?"
 slug: ai-and-social-mobility
 date: "2026-12-25T15:48:00+08:00"
 written: "2026.12"
 note: true
+unnumberedToc: true
 hidden: true
 share: false
 license: false
@@ -22,7 +23,7 @@ These early results fall well short of showing that AI can do all this work inde
 
 **When money can buy and replicate intelligence on a vast scale, what can someone with no capital use to change the course of their life?**
 
-## 1. Intelligence gave people without money some bargaining power
+## Intelligence gave people without money some bargaining power
 
 How did someone born into poverty ever manage to move up?
 
@@ -57,7 +58,7 @@ It rests on an important economic premise.
 
 AI is calling that premise into question.
 
-## 2. AI lets capital buy intelligence directly
+## AI lets capital buy intelligence directly
 
 Buying intelligence used to involve a complicated process.
 
@@ -115,7 +116,7 @@ An entrepreneur who wanted to put a gifted young person's mind to work generally
 
 **The very act of buying intelligence gave some people who owned no capital a chance to accumulate it.** If a company can buy the same capability directly from a model provider, does any of that money still have to pass through the young person's hands?
 
-## 3. An advantage people have relied on for two centuries may be disappearing
+## An advantage people have relied on for two centuries may be disappearing
 
 Here's a very rough reading of history through the lens of scarce resources.
 
@@ -142,7 +143,7 @@ This is where I part company with some of the more optimistic accounts of techno
 
 Even if entirely new occupations emerge, AI may learn them quickly.
 
-## 4. The most dangerous possibility is losing the means to build your first capital
+## The most dangerous possibility is losing the means to build your first capital
 
 For most ordinary families, the hardest part is going from zero to the first meaningful sum of money.
 
@@ -153,7 +154,7 @@ Consider two fictional people.
 
 Assume both earn a fixed annual return of 5% on their assets and deposit each year's savings at year-end. Ignore taxes, inflation and investment volatility for this thought experiment.
 
-### Scenario one — Intellectual skills remain scarce
+### Intellectual skills remain scarce
 
 A works hard, lands a well-paid technical job and saves 400,000 yuan a year. B makes no further contributions.
 
@@ -166,7 +167,7 @@ A works hard, lands a well-paid technical job and saves 400,000 yuan a year. B m
 
 A still hasn't overtaken B, but has moved a considerable distance up the economic ladder and can give the next generation a tremendous head start.
 
-### Scenario two — AI sharply reduces the rewards for intellectual work
+### AI sharply reduces the rewards for intellectual work
 
 Now suppose A can save only 50,000 yuan a year. Everything else stays the same.
 
@@ -187,7 +188,7 @@ The example tells us nothing about how far wages will fall. It illustrates somet
 
 If that route becomes substantially weaker, the stock market can be open to everyone and many people will still have too little principal to participate meaningfully in the growth of wealth.
 
-## 5. Some early warning signs
+## Some early warning signs
 
 We are a long way from proving that AI has already entrenched class divisions on a large scale. A few studies are worth watching.
 
@@ -228,9 +229,9 @@ That alone doesn't establish that a technology monopoly will emerge. But suppose
 
 When technology is moving this fast, six months can matter a great deal.
 
-## 6. For small companies, two forces pull in opposite directions
+## For small companies, two forces pull in opposite directions
 
-### The first force — Starting a business gets much cheaper
+### Starting a business gets much cheaper
 
 Starting a company once meant hiring a product manager, front-end and back-end engineers, a machine learning engineer, a UI designer, a tester and marketing staff.
 
@@ -240,7 +241,7 @@ There's already some experimental evidence for this possibility. In a [field exp
 
 AI may help small businesses make up for shortages of talent and expertise.
 
-### The second force — Large companies can copy innovations faster
+### Large companies can copy innovations faster
 
 Startups have traditionally challenged large companies in several ways.
 
@@ -271,7 +272,7 @@ We could see more solo businesses making millions of yuan a year even as a handf
 
 The two trends are entirely compatible.
 
-## 7. Why I still think people born into poverty will have ways to get ahead
+## Why I still think people born into poverty will have ways to get ahead
 
 The pessimistic scenario rests on several assumptions that could turn out to be wrong.
 
@@ -331,7 +332,7 @@ Possible arrangements include the following.
 
 Whether any of these policies emerge and how well they work depend on political, economic and social choices. Technology leaves more than one possible outcome.
 
-## 8. What worries me most is a prosperous society with little mobility
+## What worries me most is a prosperous society with little mobility
 
 Two concepts often get muddled in discussions about AI.
 
@@ -359,7 +360,7 @@ A person could live far better than before and find it much harder to change the
 
 I suspect the first may be considerably easier to achieve through technology.
 
-## 9. Which kind of society will emerge?
+## Which kind of society will emerge?
 
 I think much depends on two variables. How widely available is advanced AI? How widely distributed is ownership of the assets that make it productive?
 
@@ -374,11 +375,11 @@ Most people could have access to powerful AI and enjoy steadily improving living
 
 People could still start companies, invent things, make money and move up. **Building wealth solely by selling intellectual labor could become much harder.**
 
-## 10. What can ordinary people do over the next five years?
+## What can ordinary people do over the next five years?
 
 If the rewards for intellectual work change dramatically over the coming decade, the next five years could be particularly important. For anyone who depends mainly on earnings from work, four things are worth considering early.
 
-### First, build up capital while scarce skills still command a premium
+### Build up capital while scarce skills still command a premium
 
 Even without investment returns, differences in annual savings add up over five or ten years.
 
@@ -393,7 +394,7 @@ Beyond investment returns, savings buy time to regroup after losing a job, start
 
 In a highly uncertain future, that freedom of choice may be especially valuable.
 
-### Second, acquire a stake in productive assets early
+### Acquire a stake in productive assets early
 
 Discussions of financial independence often begin with a calculation of how much wealth it takes to cover living expenses from investment returns. AI raises a more basic question. In what capacity will ordinary people share in the gains from technological progress?
 
@@ -408,7 +409,7 @@ Beyond financial assets, people can also build other lasting sources of income.
 - Data and intellectual property they have independent legal rights to use.
 - Long-standing business relationships.
 
-### Third, use AI to try creating something of your own
+### Use AI to try creating something of your own
 
 Bringing a product from idea to market might once have required hiring a small team. One person with AI now has a chance to do much of that work independently. For someone curious about starting a business, here is one possible progression.
 
@@ -423,7 +424,7 @@ Bringing a product from idea to market might once have required hiring a small t
 
 The process forces you to learn things that are hard to learn systematically in school or in a specialized technical role, including discovering demand, finding customers, selling, setting prices, exercising commercial judgment and organizing resources.
 
-### Fourth, gradually reduce dependence on a single technical skill
+### Gradually reduce dependence on a single technical skill
 
 Specialist skills remain worth learning. But if the time it takes for a rare skill to become commonplace keeps shrinking, it makes sense to widen your focus.
 
@@ -444,7 +445,7 @@ An engineer who creates substantial commercial value for a platform may earn a s
 
 While respecting intellectual property, confidentiality obligations and rules on outside work, can people gradually build something of their own over the course of a career?
 
-## 11. Where I come down
+## Where I come down
 
 Back to the original question. Could extraordinarily capable AI make it harder for people born near the bottom to move up?
 
