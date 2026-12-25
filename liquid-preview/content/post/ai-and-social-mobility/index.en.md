@@ -73,15 +73,47 @@ An entrepreneur who wanted to put a gifted young person's mind to work generally
 
 **The very act of buying intelligence gave some people who owned no capital a chance to accumulate it.** If a company can buy the same capability directly from a model provider, does any of that money still have to pass through the young person's hands?
 
-As machines took over physical work, farmers could move into factories and factory workers’ children could go to college and become engineers. For two centuries, one piece of advice served many people well.
+## How does AI compare with earlier waves of technology in China?
 
-**When technology replaces less skilled work, use education to move into more skilled work.**
+Whenever the conversation turns to AI and employment, someone asks a fair question. Haven’t people worried about losing their jobs in every technological revolution, only to see new kinds of work emerge?
 
-What if this time AI excels at mathematics, programming, scientific research, language, artistic creation and business analysis all at once?
+Looking back at the past few decades in China, I’d like to ask something more specific than how many jobs emerged. **When a business wins more orders, who else does it have to pay?**
 
-Where should people move next?
+### Rural industrialization gave farmers a chance to earn wages
 
-That’s where I part company with some technology optimists. Past advances created jobs, and the next one may too. But AI might learn those new occupations quickly. How many will still pay people a premium for years of training?
+According to the [National Bureau of Statistics yearbook](https://www.stats.gov.cn/sj/ndsj/2001c/e0504c.htm), employment in China’s township and village enterprises rose from 28.27 million in 1978 to 135 million in 1996. Economic reforms, the opening of markets and the shift of rural workers out of agriculture all contributed. Machinery alone can hardly take the credit.
+
+How could factories absorb so many people when machines saved labor? Consider a furniture factory. A power saw reduces the time it takes to make a table. But a factory that once sold to a few neighboring villages might start selling nationwide. If orders grow faster than output per worker, the factory still needs to hire. For a young person whose family owns little beyond a small plot of land, that opening means a chance to start saving by operating a machine they could never afford to buy.
+
+### As computers spread, writing software became a business
+
+Once the same factory installs inventory management software, its staff spend less time reconciling accounts by hand. Meanwhile, thousands of factories across China need to put purchasing, inventory and accounting on computers. People can make a living writing, installing and maintaining the software.
+
+According to [China’s Ministry of Industry and Information Technology](https://wap.miit.gov.cn/gxsj/tjfx/rjy/art/2020/art_867fab663b7b4120b588d4cd84d95052.html), employment in the software industry grew from fewer than 300,000 people in 2001 to more than two million in 2010. A child from a family that could never afford a factory or its equipment had a chance to study programming and earn a living helping businesses across the country go digital.
+
+Of course, the person who lost a bookkeeping job and the person who earned a programmer’s salary could easily be two different people. Several years of schooling can stand between a growing industry and a worker hoping to change careers.
+
+### Online stores and livestreams gave small factories direct access to customers
+
+In 2006, young people returning to Dongfeng village in Shaji, Jiangsu, began selling flat-pack furniture online. What stayed with me was a [set of figures recorded by the World Bank](https://documents1.worldbank.org/curated/en/896971468194972881/pdf/102725-PUBReplacement-PUBLIC.pdf#page=36). By the end of 2010, about 400 households in the village were selling online. The village also had six board-processing factories, two hardware factories, 15 logistics and shipping companies and even seven computer shops.
+
+With the rise of mobile internet, shoppers could watch a host demonstrate how to assemble a bed or show how deep a drawer was, right on their phones. A [report from Jiangsu](https://zgjssw.gov.cn/shixianchuanzhen/xuzhou/202608/t20260818_8589074.shtml) describes furniture sellers in Shaji livestreaming on Taobao and Douyin, and local photography studios specializing in product shots for online shops.
+
+Only a few people in a village will ever build a large online store. But when one succeeds, neighbors can start businesses processing boards, photographing products or shipping orders. **Some of the opportunity came from the fact that successful people still needed other people.**
+
+Shaji was hardly typical. A [randomized study of a rural e-commerce expansion program in China](https://www.nber.org/papers/w24384) found that some households paid less for goods, yet found little evidence of widespread income gains for local producers and workers. Buying inexpensive furniture online and finding a market for the furniture you make are very different achievements.
+
+### AI can also do some of the work those earlier waves created
+
+Imagine the store decides tomorrow to sell overseas. It might once have hired people to translate product pages, draw room layouts showing how the furniture fits, write a shipping calculator and answer customer inquiries across time zones. Today the owner can ask the same model to try its hand at all four.
+
+Earlier machines displaced workers too. A [study tracking Chinese households](https://www.nber.org/papers/w30707) found that greater exposure to industrial robots hurt workers’ employment and hourly wages. What concerns me about generative AI is the range of occupations it can reach. Someone displaced from a factory could once try learning design, programming or online retail. Now several fields that person might move into could be adopting the same type of model at the same time.
+
+The outcome for one store using AI may also differ from the outcome when a hundred stores use it. The first store to cut its translation bill might pocket the savings. Once every competitor can produce foreign-language pages cheaply, lower prices may pass those savings on to customers. Or merchants may spend the money bidding for scarce advertising slots on the platform. Even if orders multiply, little of that growth may reach the translators and designers who might once have started businesses by taking on these jobs.
+
+Then again, without AI, the factory might never have been able to afford an overseas launch. In that case, the translation job would never have existed. Now that the factory has won the business, it may even hire more people on the shop floor.
+
+So here’s what I want to know. **Did AI save a small factory an expense it could never have afforded, or did it take away the first paying job someone else could have landed?** The two can look much the same on a company’s cost sheet. Their consequences for social mobility can be very different.
 
 ## The most dangerous possibility is losing the means to build your first capital
 
@@ -260,35 +292,6 @@ The bottom right worries me most. A small group gets the best AI first and can u
 
 People could still start companies, invent things, make money and move up. **Building wealth solely by selling intellectual labor could become much harder.**
 
-## What can ordinary people do over the next five years?
-
-For those of us who depend mostly on a paycheck, I think four things are worth doing over the next five years.
-
-**Save while your skills still command a premium.** At 200,000 yuan a year, you’d have a million in five years even before investment returns. That buys time to choose your next job after a layoff. Like the graduate who could afford a year without worrying about rent, you might be able to give an idea of your own a try.
-
-**Build a stake in something that can keep earning income.** That might be equity in a company, software you own, a brand, original work or intellectual property you have the right to use independently.
-
-If companies use AI to cut labor costs sharply, some of the gains may reach shareholders. Buying technology stocks offers no guarantee of excess returns. Competition, valuations, regulation and changes in the direction of technology can all keep the social value of AI from turning into investment returns for today's shareholders.
-
-**Use AI to build something people will pay for.** Here are a few milestones I’d work toward.
-
-| Stage | Goal |
-| --- | --- |
-| 1 | Build a product you'd keep using yourself |
-| 2 | Find 100 real users beyond yourself |
-| 3 | Win the first paying customer |
-| 4 | Reach ¥1,000 in recurring monthly revenue |
-| 5 | Reach ¥10,000 in recurring monthly revenue |
-| 6 | Build a business in which revenue can grow independently of your working hours |
-
-The process forces you to learn things that are hard to learn systematically in school or in a specialized technical role, including discovering demand, finding customers, selling, setting prices, exercising commercial judgment and organizing resources.
-
-**Look beyond a single technical skill.** Alongside learning how to build something, work out who would pay for it, how to reach them and why they’d keep using it. Then ask yourself, **how much of the lasting value I create will I own?**
-
-An engineer who creates substantial commercial value for a platform may earn a salary, a bonus and perhaps equity. The company still owns the platform's data, customer relationships, distribution channels, technology and most of the residual gains.
-
-While respecting intellectual property, confidentiality obligations and rules on outside work, can people gradually build something of their own over the course of a career?
-
 ## Where I come down
 
 Back to the original question. Could extraordinarily capable AI make it harder for people born near the bottom to move up?
@@ -303,6 +306,6 @@ But a few successful one-person companies and a few young, self-made billionaire
 
 **In the past, owners of capital had to find sufficiently intelligent people to keep growing their wealth. In the future, they may increasingly be able to buy, replicate and direct intelligence, reducing their dependence on individual workers.**
 
-So my advice to a young person from an ordinary family would be to save while their skills still pay well, build a product and gradually earn customers and a reputation. The more I think about that advice, the more it brings me back to the question I started with.
+Think back to the furniture makers in Shaji. If the next online store grows tenfold, how many other businesses in the village will get their start because of it?
 
 **If someone who starts with no capital must own capital to share in the gains from technological progress, how many opportunities will they have left to earn that first stake?**
