@@ -16,6 +16,10 @@ groups:
     order: 4
     name: "Shanxi"
     nameZh: "山西"
+  henan:
+    order: 4.5
+    name: "Henan"
+    nameZh: "河南"
   shandong:
     order: 5
     name: "Shandong"
@@ -72,6 +76,10 @@ groups:
     order: 14.7
     name: "Jiangxi"
     nameZh: "江西"
+  anhui:
+    order: 14.9
+    name: "Anhui"
+    nameZh: "安徽"
   jiangsu:
     order: 15
     name: "Jiangsu"
@@ -8103,6 +8111,76 @@ visits:
     regionZh: "埃及"
     latitude: 29.98708
     longitude: 31.21181
+    photos: []
+  - id: kinmen
+    group: fujian
+    geoGroup: china
+    name: "Kinmen"
+    nameZh: "金门"
+    region: "Fujian"
+    regionZh: "福建"
+    latitude: 24.43676
+    longitude: 118.31864
+    photos: []
+  - id: huangshan
+    group: anhui
+    geoGroup: china
+    name: "Huangshan"
+    nameZh: "黄山"
+    region: "Anhui"
+    regionZh: "安徽"
+    latitude: 30.1327
+    longitude: 118.1663
+    photos: []
+  - id: chengkan
+    group: anhui
+    geoGroup: china
+    name: "Chengkan"
+    nameZh: "呈坎"
+    region: "Anhui · Huangshan"
+    regionZh: "安徽 · 黄山"
+    latitude: 29.91774
+    longitude: 118.27399
+    photos: []
+  - id: luoyang
+    group: henan
+    geoGroup: china
+    name: "Luoyang"
+    nameZh: "洛阳"
+    region: "Henan"
+    regionZh: "河南"
+    latitude: 34.61965
+    longitude: 112.44770
+    photos: []
+  - id: sapporo
+    group: japan
+    geoGroup: international
+    name: "Sapporo"
+    nameZh: "札幌"
+    region: "Japan · Hokkaido"
+    regionZh: "日本 · 北海道"
+    latitude: 43.06194
+    longitude: 141.35429
+    photos: []
+  - id: otaru
+    group: japan
+    geoGroup: international
+    name: "Otaru"
+    nameZh: "小樽"
+    region: "Japan · Hokkaido"
+    regionZh: "日本 · 北海道"
+    latitude: 43.19068
+    longitude: 140.9946
+    photos: []
+  - id: hakodate
+    group: japan
+    geoGroup: international
+    name: "Hakodate"
+    nameZh: "函馆"
+    region: "Japan · Hokkaido"
+    regionZh: "日本 · 北海道"
+    latitude: 41.76879
+    longitude: 140.72901
     photos: []
 
 demo:
